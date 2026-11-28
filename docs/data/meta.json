@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-27T22:35:52.020203+00:00",
-  "item_count": 502,
-  "competitor_count": 28,
-  "ai_news_count": 342,
-  "regulatory_count": 132,
+  "generated_at": "2026-11-28T21:38:24.152163+00:00",
+  "item_count": 352,
+  "competitor_count": 24,
+  "ai_news_count": 226,
+  "regulatory_count": 102,
   "competitors": [
     "Eltropy",
     "Kasisto",
@@ -49,7 +49,7 @@
     },
     "HN search: conversational AI": {
       "ok": true,
-      "count": 12
+      "count": 10
     },
     "HN search: voice AI": {
       "ok": true,
@@ -61,7 +61,7 @@
     },
     "HN search: banking AI": {
       "ok": true,
-      "count": 3
+      "count": 2
     },
     "HN search: credit union AI": {
       "ok": true,
@@ -69,19 +69,19 @@
     },
     "Reddit r/MachineLearning": {
       "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.pullpush.io/reddit/search/submission/?subreddit=MachineLearning&size=100&sort=desc&sort_type=created_utc"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=MachineLearning&size=100&sort=desc&sort_type=created_utc"
     },
     "Reddit r/singularity": {
       "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.pullpush.io/reddit/search/submission/?subreddit=singularity&size=100&sort=desc&sort_type=created_utc"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=singularity&size=100&sort=desc&sort_type=created_utc"
     },
     "Reddit r/fintech": {
       "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.pullpush.io/reddit/search/submission/?subreddit=fintech&size=100&sort=desc&sort_type=created_utc"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=fintech&size=100&sort=desc&sort_type=created_utc"
     },
     "Reddit r/CreditUnions": {
       "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.pullpush.io/reddit/search/submission/?subreddit=CreditUnions&size=100&sort=desc&sort_type=created_utc"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=CreditUnions&size=100&sort=desc&sort_type=created_utc"
     },
     "RSS: TechCrunch AI": {
       "ok": true,
@@ -89,7 +89,7 @@
     },
     "RSS: Finextra": {
       "ok": true,
-      "count": 50
+      "count": 0
     },
     "RSS: American Banker": {
       "ok": true,
@@ -117,15 +117,15 @@
     },
     "Regulatory: NCUA": {
       "ok": true,
-      "count": 39
+      "count": 7
     },
     "Regulatory: Treasury": {
       "ok": true,
-      "count": 42
+      "count": 44
     },
     "Google News: \"Eltropy\"": {
       "ok": true,
-      "count": 12
+      "count": 13
     },
     "Google News: \"Kasisto\"": {
       "ok": true,
@@ -137,7 +137,7 @@
     },
     "Google News: \"Glia\"": {
       "ok": true,
-      "count": 4
+      "count": 0
     },
     "Google News: \"Active.Ai\"": {
       "ok": true,
@@ -153,7 +153,7 @@
     },
     "Google News: \"Born Digital\"": {
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "Google News: conversational AI banking": {
       "ok": true,
@@ -161,15 +161,15 @@
     },
     "Google News: voice AI bank": {
       "ok": true,
-      "count": 28
+      "count": 23
     },
     "Google News: agentic AI bank": {
       "ok": true,
-      "count": 55
+      "count": 30
     },
     "Google News: credit union AI": {
       "ok": true,
-      "count": 52
+      "count": 15
     },
     "Blog: Eltropy Blog": {
       "ok": true,
