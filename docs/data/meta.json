@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T16:24:30.004937+00:00",
-  "item_count": 448,
-  "competitor_count": 22,
-  "ai_news_count": 295,
-  "regulatory_count": 131,
+  "generated_at": "2026-12-04T21:55:23.560326+00:00",
+  "item_count": 504,
+  "competitor_count": 28,
+  "ai_news_count": 339,
+  "regulatory_count": 137,
   "competitors": [
     "Eltropy",
     "Kasisto",
@@ -25,7 +25,7 @@
     },
     "HN search: Posh": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "HN search: Glia": {
       "ok": true,
@@ -68,20 +68,20 @@
       "count": 0
     },
     "Reddit r/MachineLearning": {
-      "ok": false,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=MachineLearning&size=100&sort=desc&sort_type=created_utc"
+      "ok": true,
+      "count": 0
     },
     "Reddit r/singularity": {
-      "ok": false,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=singularity&size=100&sort=desc&sort_type=created_utc"
+      "ok": true,
+      "count": 0
     },
     "Reddit r/fintech": {
-      "ok": false,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=fintech&size=100&sort=desc&sort_type=created_utc"
+      "ok": true,
+      "count": 0
     },
     "Reddit r/CreditUnions": {
-      "ok": false,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=CreditUnions&size=100&sort=desc&sort_type=created_utc"
+      "ok": true,
+      "count": 0
     },
     "RSS: TechCrunch AI": {
       "ok": true,
@@ -89,7 +89,7 @@
     },
     "RSS: Finextra": {
       "ok": true,
-      "count": 49
+      "count": 48
     },
     "RSS: American Banker": {
       "ok": true,
@@ -97,7 +97,7 @@
     },
     "RSS: Product Hunt — AI": {
       "ok": true,
-      "count": 49
+      "count": 48
     },
     "Regulatory: CFPB": {
       "ok": true,
@@ -113,19 +113,19 @@
     },
     "Regulatory: FDIC": {
       "ok": true,
-      "count": 18
+      "count": 19
     },
     "Regulatory: NCUA": {
       "ok": true,
-      "count": 39
+      "count": 37
     },
     "Regulatory: Treasury": {
       "ok": true,
-      "count": 39
+      "count": 46
     },
     "Google News: \"Eltropy\"": {
       "ok": true,
-      "count": 11
+      "count": 12
     },
     "Google News: \"Kasisto\"": {
       "ok": true,
@@ -137,7 +137,7 @@
     },
     "Google News: \"Glia\"": {
       "ok": true,
-      "count": 0
+      "count": 3
     },
     "Google News: \"Active.Ai\"": {
       "ok": true,
@@ -145,7 +145,7 @@
     },
     "Google News: \"Omilia\"": {
       "ok": true,
-      "count": 2
+      "count": 3
     },
     "Google News: \"Gridspace\"": {
       "ok": true,
@@ -153,7 +153,7 @@
     },
     "Google News: \"Born Digital\"": {
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "Google News: conversational AI banking": {
       "ok": true,
@@ -161,15 +161,15 @@
     },
     "Google News: voice AI bank": {
       "ok": true,
-      "count": 4
+      "count": 18
     },
     "Google News: agentic AI bank": {
       "ok": true,
-      "count": 55
+      "count": 56
     },
     "Google News: credit union AI": {
       "ok": true,
-      "count": 10
+      "count": 43
     },
     "Blog: Eltropy Blog": {
       "ok": true,
