@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T21:50:08.534684+00:00",
-  "item_count": 497,
+  "generated_at": "2026-12-06T21:44:31.935653+00:00",
+  "item_count": 494,
   "competitor_count": 29,
-  "ai_news_count": 339,
-  "regulatory_count": 129,
+  "ai_news_count": 335,
+  "regulatory_count": 130,
   "competitors": [
     "Eltropy",
     "Kasisto",
@@ -68,16 +68,16 @@
       "count": 0
     },
     "Reddit r/MachineLearning": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
     },
     "Reddit r/singularity": {
       "ok": true,
       "count": 0
     },
     "Reddit r/fintech": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
     },
     "Reddit r/CreditUnions": {
       "ok": false,
@@ -117,7 +117,7 @@
     },
     "Regulatory: NCUA": {
       "ok": true,
-      "count": 36
+      "count": 37
     },
     "Regulatory: Treasury": {
       "ok": true,
@@ -157,15 +157,15 @@
     },
     "Google News: conversational AI banking": {
       "ok": true,
-      "count": 25
+      "count": 24
     },
     "Google News: voice AI bank": {
       "ok": true,
-      "count": 16
+      "count": 14
     },
     "Google News: agentic AI bank": {
       "ok": true,
-      "count": 53
+      "count": 51
     },
     "Google News: credit union AI": {
       "ok": true,
