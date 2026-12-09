@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T03:26:56.114016+00:00",
-  "item_count": 495,
-  "competitor_count": 33,
-  "ai_news_count": 328,
-  "regulatory_count": 134,
+  "generated_at": "2026-12-09T00:36:42.770821+00:00",
+  "item_count": 485,
+  "competitor_count": 31,
+  "ai_news_count": 322,
+  "regulatory_count": 132,
   "competitors": [
     "Eltropy",
     "Kasisto",
@@ -45,11 +45,11 @@
     },
     "HN search: Born Digital": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "HN search: conversational AI": {
       "ok": true,
-      "count": 10
+      "count": 9
     },
     "HN search: voice AI": {
       "ok": true,
@@ -80,8 +80,8 @@
       "count": 0
     },
     "Reddit r/CreditUnions": {
-      "ok": false,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
+      "ok": true,
+      "count": 0
     },
     "RSS: TechCrunch AI": {
       "ok": true,
@@ -105,7 +105,7 @@
     },
     "Regulatory: Federal Reserve": {
       "ok": true,
-      "count": 20
+      "count": 19
     },
     "Regulatory: OCC": {
       "ok": true,
@@ -113,19 +113,19 @@
     },
     "Regulatory: FDIC": {
       "ok": true,
-      "count": 19
+      "count": 20
     },
     "Regulatory: NCUA": {
       "ok": true,
-      "count": 35
+      "count": 36
     },
     "Regulatory: Treasury": {
       "ok": true,
-      "count": 45
+      "count": 42
     },
     "Google News: \"Eltropy\"": {
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "Google News: \"Kasisto\"": {
       "ok": true,
@@ -157,7 +157,7 @@
     },
     "Google News: conversational AI banking": {
       "ok": true,
-      "count": 18
+      "count": 19
     },
     "Google News: voice AI bank": {
       "ok": true,
@@ -165,11 +165,11 @@
     },
     "Google News: agentic AI bank": {
       "ok": true,
-      "count": 52
+      "count": 57
     },
     "Google News: credit union AI": {
       "ok": true,
-      "count": 50
+      "count": 38
     },
     "Blog: Eltropy Blog": {
       "ok": true,
