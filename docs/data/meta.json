@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T04:59:51.801179+00:00",
-  "item_count": 499,
-  "competitor_count": 28,
-  "ai_news_count": 333,
-  "regulatory_count": 138,
+  "generated_at": "2026-12-11T07:03:26.463087+00:00",
+  "item_count": 501,
+  "competitor_count": 34,
+  "ai_news_count": 322,
+  "regulatory_count": 145,
   "competitors": [
     "Eltropy",
     "Kasisto",
@@ -68,16 +68,16 @@
       "count": 0
     },
     "Reddit r/MachineLearning": {
-      "ok": false,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
+      "ok": true,
+      "count": 0
     },
     "Reddit r/singularity": {
       "ok": false,
       "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
     },
     "Reddit r/fintech": {
-      "ok": false,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
+      "ok": true,
+      "count": 0
     },
     "Reddit r/CreditUnions": {
       "ok": true,
@@ -97,11 +97,11 @@
     },
     "RSS: Product Hunt — AI": {
       "ok": true,
-      "count": 50
+      "count": 49
     },
     "Regulatory: CFPB": {
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "Regulatory: Federal Reserve": {
       "ok": true,
@@ -113,15 +113,15 @@
     },
     "Regulatory: FDIC": {
       "ok": true,
-      "count": 20
+      "count": 23
     },
     "Regulatory: NCUA": {
       "ok": true,
-      "count": 36
+      "count": 38
     },
     "Regulatory: Treasury": {
       "ok": true,
-      "count": 47
+      "count": 48
     },
     "Google News: \"Eltropy\"": {
       "ok": true,
@@ -129,7 +129,7 @@
     },
     "Google News: \"Kasisto\"": {
       "ok": true,
-      "count": 0
+      "count": 3
     },
     "Google News: \"Posh\"": {
       "ok": true,
@@ -137,7 +137,7 @@
     },
     "Google News: \"Glia\"": {
       "ok": true,
-      "count": 5
+      "count": 8
     },
     "Google News: \"Active.Ai\"": {
       "ok": true,
@@ -153,7 +153,7 @@
     },
     "Google News: \"Born Digital\"": {
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "Google News: conversational AI banking": {
       "ok": true,
@@ -165,11 +165,11 @@
     },
     "Google News: agentic AI bank": {
       "ok": true,
-      "count": 57
+      "count": 55
     },
     "Google News: credit union AI": {
       "ok": true,
-      "count": 48
+      "count": 41
     },
     "Blog: Eltropy Blog": {
       "ok": true,
