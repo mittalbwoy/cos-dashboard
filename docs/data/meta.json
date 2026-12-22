@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T22:03:19.108621+00:00",
-  "item_count": 253,
-  "competitor_count": 3,
-  "ai_news_count": 202,
-  "regulatory_count": 48,
+  "generated_at": "2026-12-22T20:19:22.403967+00:00",
+  "item_count": 520,
+  "competitor_count": 32,
+  "ai_news_count": 348,
+  "regulatory_count": 140,
   "competitors": [
     "Eltropy",
     "Kasisto",
@@ -49,7 +49,7 @@
     },
     "HN search: conversational AI": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "HN search: voice AI": {
       "ok": true,
@@ -69,19 +69,19 @@
     },
     "Reddit r/MachineLearning": {
       "ok": false,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=MachineLearning&size=100&sort=desc&sort_type=created_utc"
+      "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
     },
     "Reddit r/singularity": {
       "ok": false,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=singularity&size=100&sort=desc&sort_type=created_utc"
+      "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
     },
     "Reddit r/fintech": {
       "ok": false,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=fintech&size=100&sort=desc&sort_type=created_utc"
+      "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
     },
     "Reddit r/CreditUnions": {
       "ok": false,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=CreditUnions&size=100&sort=desc&sort_type=created_utc"
+      "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
     },
     "RSS: TechCrunch AI": {
       "ok": true,
@@ -97,7 +97,7 @@
     },
     "RSS: Product Hunt — AI": {
       "ok": true,
-      "count": 49
+      "count": 48
     },
     "Regulatory: CFPB": {
       "ok": true,
@@ -109,7 +109,7 @@
     },
     "Regulatory: OCC": {
       "ok": true,
-      "count": 0
+      "count": 10
     },
     "Regulatory: FDIC": {
       "ok": true,
@@ -117,19 +117,19 @@
     },
     "Regulatory: NCUA": {
       "ok": true,
-      "count": 0
+      "count": 39
     },
     "Regulatory: Treasury": {
       "ok": true,
-      "count": 0
+      "count": 43
     },
     "Google News: \"Eltropy\"": {
       "ok": true,
-      "count": 0
+      "count": 8
     },
     "Google News: \"Kasisto\"": {
       "ok": true,
-      "count": 0
+      "count": 4
     },
     "Google News: \"Posh\"": {
       "ok": true,
@@ -137,7 +137,7 @@
     },
     "Google News: \"Glia\"": {
       "ok": true,
-      "count": 0
+      "count": 5
     },
     "Google News: \"Active.Ai\"": {
       "ok": true,
@@ -145,7 +145,7 @@
     },
     "Google News: \"Omilia\"": {
       "ok": true,
-      "count": 0
+      "count": 5
     },
     "Google News: \"Gridspace\"": {
       "ok": true,
@@ -153,23 +153,23 @@
     },
     "Google News: \"Born Digital\"": {
       "ok": true,
-      "count": 0
+      "count": 7
     },
     "Google News: conversational AI banking": {
       "ok": true,
-      "count": 0
+      "count": 19
     },
     "Google News: voice AI bank": {
       "ok": true,
-      "count": 0
+      "count": 23
     },
     "Google News: agentic AI bank": {
       "ok": true,
-      "count": 0
+      "count": 52
     },
     "Google News: credit union AI": {
       "ok": true,
-      "count": 0
+      "count": 52
     },
     "Blog: Eltropy Blog": {
       "ok": true,
