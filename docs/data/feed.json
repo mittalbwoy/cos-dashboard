@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:19:22.403967+00:00",
+  "generated_at": "2026-12-23T19:53:24.750728+00:00",
   "items": [
     {
       "id": "07a1d734e6e8",
@@ -92,12 +92,412 @@
       "category": "ai-news"
     },
     {
+      "id": "6a7c9a785fd2",
+      "title": "Financial institutions issue new guidance on AI agents - WJCL",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOE5qX3YwNHVUNFprTmhiMF9XWXBTTDduaVlTbVY4Ym04RF9SSGJ5V19EcEdoZ1ZMX2sxejBDX002RnZudTBXbjY2VjlHWktRYVo4MFdVZnpMcHIteGNPMWp0Ym5nU1laOUZPYklyeWdlVld6dl9aUHdaclV6Ujd3a0VDY2wzZzl0WThhR3VMVExkd2VuVmVz?oc=5",
+      "source": "Google News",
+      "date": "2026-12-23T19:14:00+00:00",
+      "snippet": "Financial institutions issue new guidance on AI agents WJCL",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "4e7b99fecb82",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-23T18:51:10+00:00",
+      "snippet": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "f23431745678",
+      "title": "Ask HN: AI \"agents\" (not chatbots) for regular office work (not coding)",
+      "url": "https://news.ycombinator.com/item?id=51026774",
+      "source": "Hacker News",
+      "date": "2026-12-23T18:21:29+00:00",
+      "snippet": "I am a knowledgeworker, I spend my days between emails, Team, spreadsheets (creating, editing, adding data), word documents, reading .pdf(s), ERP, SaaS (downloading files/data). I do use ChatGPT and Clause chatbots, and they are great. I also do some coding but not much yet. And I am not that good with CLI. I hear so…",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "8782809b0a05",
+      "title": "Ransomware gang claims 54,000 SSNs from ND credit union",
+      "url": "https://www.americanbanker.com/news/ransomware-gang-claims-54-000-ssns-from-n-d-credit-union",
+      "source": "American Banker",
+      "date": "2026-12-23T18:00:47+00:00",
+      "snippet": "Rhysida claimed it took member Social Security numbers, debit card data and exam reports from First Community Credit Union.",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "f90237cf3c59",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-23T16:43:29+00:00",
+      "snippet": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "6daa2730491a",
+      "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
+      "url": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase",
+      "source": "Finextra",
+      "date": "2026-12-23T16:23:00+00:00",
+      "snippet": "Kakao Pay has partnered with the US cryptocurrency exchange to develop a won-backed stablecoin, Reuters reported.",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "fd322832af64",
+      "title": "Cross River Partners with Preql AI to Scale Responsible Agentic Intelligence - FF News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcDJ6Ym9fcVFIdHlNbzgxOE4xZ1BzbzRMa24wU3FGTGc3NEJDeXpsalJrWkVoVVlXMDJuSDhZR2xZNVZjNGw3ZGZGRElTTWkwX0lTcDJnYkZkOTFNSUh6OU1FX3RBOTZsZGlVUmdGbUJHWjhnVVlZSTdIdjlNYnJYZXdGUjl6WDlKdGYwaEE5T2pjTkNwUkF5XzE4N2l1VjVxZ2w0Yk9EUm5wQ09mbDBPR21fdw?oc=5",
+      "source": "Google News",
+      "date": "2026-12-23T15:53:38+00:00",
+      "snippet": "Cross River Partners with Preql AI to Scale Responsible Agentic Intelligence FF News",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "4dbb99c96ce6",
+      "title": "US Treasury Yields Edge Higher As Inflation Stays Elevated - Finimize",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObFJySjZGb0IweWFXYjJyUVZtT1BJZC1CZHVJTmZ6SnQ4RzU1WjRnTV9xYW1ILXVkWkgwUmtvVlAydnd5SGNzTi1ZeGhHNGszbF9IR0tCWW1aaUxxbEx0QndMMW0tejdYc0UxUEdwVWxPbE1LY25QVTg2bnZTOThxU2tqM3FMYmk1MVVVQnkwUFU?oc=5",
+      "source": "Treasury",
+      "date": "2026-12-23T14:58:29+00:00",
+      "snippet": "US Treasury Yields Edge Higher As Inflation Stays Elevated Finimize",
+      "competitors": [],
+      "category": "regulatory"
+    },
+    {
+      "id": "d70b85e18773",
+      "title": "Federal Reserve Extends Check Processing as Treasury Shifts to Digital Payments - FF News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb1BmTEQ1enZnbUdFRUtQNUlEZzQ0YnNmZ1pYOWdDSHVDM0o0dEZoWXRwZzFVVzAxSlE4bEVtRHJjcmhBMDNiQTFjVlNhYU9Ta2c0RGZpWWF2dTVaalVlYmVJOGZsajF0cmRpTnJ3VzJiYW5yNmlmLUdFRnB1dzk1U3FMVVVhX1k5?oc=5",
+      "source": "Treasury",
+      "date": "2026-12-23T14:33:01+00:00",
+      "snippet": "Federal Reserve Extends Check Processing as Treasury Shifts to Digital Payments FF News",
+      "competitors": [],
+      "category": "regulatory"
+    },
+    {
+      "id": "9d8e6290a3ae",
+      "title": "Show HN: PlotJuggler4, multi-modal robotic data visualization",
+      "url": "https://github.com/PlotJuggler/PlotJuggler",
+      "source": "Hacker News",
+      "date": "2026-12-23T14:29:50+00:00",
+      "snippet": "I have always said that PlotJuggler is my love letter to the open source robotic community. This pet project started in 2016, aiming to build the tool of timeseries visualization that I wish I had. But in the last year, thanks to AI Agentic coding, I was finally able to build the software I could only dream of. PJ4 ca…",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "e5802a8ed89d",
+      "title": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
+      "url": "https://github.com/voyager67/freefall-windows",
+      "source": "Hacker News",
+      "date": "2026-12-23T14:29:12+00:00",
+      "snippet": "",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "2797338a5933",
+      "title": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
+      "url": "https://news.ycombinator.com/item?id=51023533",
+      "source": "Hacker News",
+      "date": "2026-12-23T14:28:53+00:00",
+      "snippet": "",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "35abd6ca36c2",
+      "title": "High inflation, strong GDP reports bolster Fed outlook",
+      "url": "https://www.americanbanker.com/news/high-inflation-strong-gdp-reports-bolster-fed-outlook",
+      "source": "American Banker",
+      "date": "2026-12-23T14:14:31+00:00",
+      "snippet": "The Bureau of Economic Analysis Wednesday reported that the personal consumption expenditures index clocked in at 3.8% for November, confirming the view outlined by monetary policymakers earlier this month that inflation has not slowed down.",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "1b938c285f13",
+      "title": "When Your Vendor's AI Makes the Decision: 5 Questions for CUs - CUTimes",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeXhOUENMME9DaW44UHZPQnpERnhPRFlVandYZU5sdVdyU3Z0YUcwSG1ZQ2xqdmFUaDRhZ0kyQ2l3bTh2VXBzOXdJLU9HcTdqblhHclJpcVQ2Sm9vMDEzdHJVMkExTzUxYWIxMUpvVGMtbGNzWkRGYzR2MWc5cl94VEFJUEtybUUtWWpCLTJzNmJlMl9aT1E?oc=5",
+      "source": "Google News",
+      "date": "2026-12-23T14:01:54+00:00",
+      "snippet": "When Your Vendor's AI Makes the Decision: 5 Questions for CUs CUTimes",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "343daa628cbb",
+      "title": "Treasury Rates Today: December 22, 2026 - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
+      "source": "Treasury",
+      "date": "2026-12-23T13:53:58+00:00",
+      "snippet": "Treasury Rates Today: December 22, 2026 Forbes",
+      "competitors": [],
+      "category": "regulatory"
+    },
+    {
+      "id": "17aea7944bdd",
+      "title": "DC-Area Credit Union Faces 1.6M Daily Cyberattacks - Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTy1BYlYxWTVuczloeWc5SUo4M2tza3RwUEQzbUJxY294alBuUC05dEtFdnRwaTFadTM5WHhGb1hURHhyU216LTBIWUFMejlKaWN0V2ZRbjRKS1B0VmpTaExWUUZvT2xyRHo1WkxrWG51WEpJM0UxcGVheG51TUxNWUJMMktHNlMta1JvM2liSmdyNWlvSlA0MXBlbVR6aXBEMkdn?oc=5",
+      "source": "Google News",
+      "date": "2026-12-23T12:53:04+00:00",
+      "snippet": "DC-Area Credit Union Faces 1.6M Daily Cyberattacks Hoodline",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "6f34b5f4f584",
+      "title": "The key mindset change that will protect banks from AI-driven fraud",
+      "url": "https://www.americanbanker.com/opinion/the-key-mindset-change-that-will-protect-banks-from-ai-driven-fraud",
+      "source": "American Banker",
+      "date": "2026-12-23T12:30:00+00:00",
+      "snippet": "Banks need to stop thinking of themselves as financial services companies with large amounts of data. The future belongs to banks that see themselves as data companies that sell financial services.",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "c7756a269ad4",
+      "title": "Do STT benchmarks agree? We checked 12 of them",
+      "url": "https://voice-ai-newsletter.krisp.ai/p/do-speech-to-text-benchmarks-agree",
+      "source": "Hacker News",
+      "date": "2026-12-23T12:00:11+00:00",
+      "snippet": "",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "b1c7b3b2ce3d",
+      "title": "Hidden Burden of Agentic Security: A \"Denial of Wallet\" Attack",
+      "url": "https://www.protect.airbus.com/blog/mythos-or-mirage-the-hidden-burden-of-agentic-security/",
+      "source": "Hacker News",
+      "date": "2026-12-23T11:01:46+00:00",
+      "snippet": "",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "fcd21d0ad1b1",
+      "title": "Judge Rules NCUA Can Seize Properties from Ex-CEO in Huge Fraud Case; Citing Lost Job, Husband Continues Fight for Retirement Funds - Credit Union Daily",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYno0ZEdBMi1FQkxWVUZ5aUJxN0dUOG1Fdmw5Slk4anpXc0sxdl93N1VJdTNZVUJZMlJsUGo0dTJMd1E1M1JFaU9uLUJjc3ZkcHk1clp0Qnd5WHBPa1g3SzM3N3h6ZHduWnBRT2hmM3A3b3o3bk11M2FLaVpWLU5UX0FRYmFhTnRva1ZkS1RuNmV4RTBDUTB1THZWLUtYSTk2WTJqbXZqNWVmam1kZksxdXNxN2l3RXdabGIzVVo3M1AzZzZIVk9BLWY4WDNZaWZVQUFncEJaVFBqU19jTlhaZ1FLZGhmWnRo?oc=5",
+      "source": "NCUA",
+      "date": "2026-12-23T10:20:28+00:00",
+      "snippet": "Judge Rules NCUA Can Seize Properties from Ex-CEO in Huge Fraud Case; Citing Lost Job, Husband Continues Fight for Retirement Funds Credit Union Daily",
+      "competitors": [],
+      "category": "regulatory"
+    },
+    {
+      "id": "1b45af70b886",
+      "title": "DoJ Issues Guidance Around Use of Third Party Providers of AI Services - Credit Union Daily",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbG5BdlgzUEcyMWV5aHRMRlM0WkVrT1QxcVBNNW4wN0hpRjJuTWpCeDJwZ0ZBRjg3S3JldXo3eGF2NlZGZkFVOUdydGRJa0FGTy1VYUpmQ3cyWTNkUHZ6ZHBlNHQ0WlB2UHluVlRidWFYS1QzVVRBbGp1UHh6WGd6Y0RzMk9odktULTZJZE5vYVZDZTN1QzZFVjNR?oc=5",
+      "source": "Google News",
+      "date": "2026-12-23T10:20:26+00:00",
+      "snippet": "DoJ Issues Guidance Around Use of Third Party Providers of AI Services Credit Union Daily",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "b1c03109244c",
+      "title": "Credit Unions Look to Bring Crypto Wallets Into Everyday Banking - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbktLY1NhSERsb1hMX2g0cnBTV0RjQlI2SFUzRzQwMXBYcEhDeWNxdUZMS3dLR01nM2J0TGhUWW1GdVFVbWtFQXluYzVfQUNSQjNHVDZjNmVZUmY2ZGdzc3lJT19SSElPSFQyZ3FDUGpMaTBFcnAwWXpkQnV3VUFXZnNvbGJPdDJiVmQ2VWxtc3MxNGpnc1Z2UDZlV0V3Q295NklPSkRpVTI0dkU?oc=5",
+      "source": "Google News",
+      "date": "2026-12-23T09:02:36+00:00",
+      "snippet": "Credit Unions Look to Bring Crypto Wallets Into Everyday Banking PYMNTS.com",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "fa53c91b99ea",
+      "title": "Bybit Pay introduces crypto bill payments in selected LATAM markets",
+      "url": "https://www.finextra.com/pressarticle/112012/bybit-pay-introduces-crypto-bill-payments-in-selected-latam-markets",
+      "source": "Finextra",
+      "date": "2026-12-23T09:00:00+00:00",
+      "snippet": "Bybit, the New Financial Platform trusted by more than 90 million users worldwide, is pleased to announce bill payment is now supported in Bybit Pay for eligible users in selected LATAM markets, enabling them to pay everyday bills directly from their Bybit balance.",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "5eca886c9eab",
+      "title": "Stripe becomes first global EMA to join Swish",
+      "url": "https://www.finextra.com/pressarticle/112013/stripe-becomes-first-global-ema-to-join-swish",
+      "source": "Finextra",
+      "date": "2026-12-23T09:00:00+00:00",
+      "snippet": "An increasing number of global payment providers are joining Swish as a natural step into the Swedish market. Stripe, one of the world’s leading financial service providers, is now joining Swish and will become the first global electronic money institution to join the system.",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "fa095d4088c8",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "source": "Hacker News",
+      "date": "2026-12-23T08:57:45+00:00",
+      "snippet": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one s…",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "d304efcef2df",
+      "title": "Lelu",
+      "url": "https://www.producthunt.com/products/lelu-ai",
+      "source": "Product Hunt — AI",
+      "date": "2026-12-23T06:23:35+00:00",
+      "snippet": "Guardrails for Claude Code, Codex and AI Agents Discussion | Link",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "8abcd4df1844",
+      "title": "What’s stopping AI agents from conquering the point of sale?",
+      "url": "https://www.americanbanker.com/payments/news/what-s-stopping-ai-agents-from-conquering-the-point-of-sale",
+      "source": "American Banker",
+      "date": "2026-12-23T04:38:41+00:00",
+      "snippet": "Payment companies have invested billions in agentic payments. Tech experts discuss what will help and hinder AI agents' march to checkout in the next year.",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "59a306bf0e79",
+      "title": "What’s stopping AI agents from conquering the point of sale? - American Banker",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbFp3X2RJOGQzUVlpYkpTRkJ3SW1qUVVRUERPQUljdmdxS2lvQ1NTX3BvQzFSVlFEcVZicGNIVzdOcGpuSDBKX2pYT0NaYW12UUdUblVfaGdVZ2dWT2U5NkdQOUdMNlNMV0lTQ01GUDdqSG9qQ2VFcDZNZW9neDAxdTF0a3QtM2ZLWWtRWV9xNE0wblh2VXAzZ0VhQzk2SUtCTlRZc3JyOA?oc=5",
+      "source": "Google News",
+      "date": "2026-12-23T04:38:41+00:00",
+      "snippet": "What’s stopping AI agents from conquering the point of sale? American Banker",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "eec4ff0e966f",
+      "title": "How banks prevent model drift, get results on AI agents",
+      "url": "https://www.americanbanker.com/news/how-banks-prevent-model-drift-get-results-on-ai-agents",
+      "source": "American Banker",
+      "date": "2026-12-23T04:02:45+00:00",
+      "snippet": "A combination of robotic process automation, deterministic models and human oversight keeps AI agents in check at three banks.",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "90317804280f",
+      "title": "Osaurus for iPhone and iPad",
+      "url": "https://www.producthunt.com/products/osaurus",
+      "source": "Product Hunt — AI",
+      "date": "2026-12-23T03:26:03+00:00",
+      "snippet": "Call your agents running locally and have them call you back Discussion | Link",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "28fc4cedeedf",
+      "title": "1.6 Million Attacks a Day: CU Faces Mounting Cyber Threat as Banking Industry Battles AI - CU Today",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVEpVcFZFVnVlQ09vUEN1TF91ck5DRXV5aThvdDhQb2NWTmVYMUpsV1F3RXpMS2lVWS1BOVZ4ZnQycXZMSTluM0lpMzVOdUNYUTNmN3dlcWRsY0c1ZmJlOFJsRE5MeGxjTVZxOVM2YWtlMDNlcmhacmRwNzBEQlJVTm5OMFQ4NDMyMWFHTENMZFRSdzY4WHlBWFI2TlB1eHc2Q19abFpmMHA5TmxRYThwMkdIY1dwRHFiMGJ1QnlWRnliUQ?oc=5",
+      "source": "Google News",
+      "date": "2026-12-23T00:11:22+00:00",
+      "snippet": "1.6 Million Attacks a Day: CU Faces Mounting Cyber Threat as Banking Industry Battles AI CU Today",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "43137833f8be",
+      "title": "Stripe-owned Bridge gets final approval for trust charter",
+      "url": "https://www.americanbanker.com/news/stripe-owned-bridge-gets-final-approval-for-trust-charter",
+      "source": "American Banker",
+      "date": "2026-12-22T22:05:45+00:00",
+      "snippet": "The stablecoin firm can now open a national trust bank subsidiary after meeting conditions laid out by the OCC earlier this year.",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "3f0007caf6a2",
+      "title": "Bob",
+      "url": "https://www.producthunt.com/products/bob-6",
+      "source": "Product Hunt — AI",
+      "date": "2026-12-22T21:58:17+00:00",
+      "snippet": "Open-source 3D engine your AI agent can drive Discussion | Link",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "5332ffa3e143",
+      "title": "Devin for iPhone and iPad",
+      "url": "https://www.producthunt.com/products/devin-by-cognition",
+      "source": "Product Hunt — AI",
+      "date": "2026-12-22T21:58:12+00:00",
+      "snippet": "Start, steer and merge coding agent work from your phone Discussion | Link",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "325ff919ce3e",
+      "title": "Agentic AI Operations in Financial Services: Start With the Foundation - BizTech Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMTdoU1hPZFk0bkwtWW9QZnZKMlpGekFCMC16MFZMZXNCY19sbjN3bFpQSjhyakQtRkNEY2s3dk9GVjVXLXAxZlJDT3ZmQnl0YzNMVm4wbVB6cXVFOHdDS1BQLXAtR0tEZFhHR0R1NmlLLTJTaTQyZ2dmZjY1NU44ZFFTVEZ0VHlydXZ1aFFmT2QzZHlQWUhEZXdIVmhlSXotOVEw?oc=5",
+      "source": "Google News",
+      "date": "2026-12-22T21:21:25+00:00",
+      "snippet": "Agentic AI Operations in Financial Services: Start With the Foundation BizTech Magazine",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "189febfc0b25",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-22T21:13:30+00:00",
+      "snippet": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "d7f30b605a2a",
+      "title": "Treasury/FinCEN Publishes Mandatory Regulations for AML Whistleblowers - WebWire",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnNVRUelRUT3pXUlAxbXRUZjJLWGVkek5XeUliZUlKV1JVVXdTN3UtMVpzVUZBWEl5VzFmeUdKbEh2WHkwZ0RQRW9VSkc5aHZVRU5HcTRfaWJ0VmRFS2E1RQ?oc=5",
+      "source": "Treasury",
+      "date": "2026-12-22T20:55:35+00:00",
+      "snippet": "Treasury/FinCEN Publishes Mandatory Regulations for AML Whistleblowers WebWire",
+      "competitors": [],
+      "category": "regulatory"
+    },
+    {
+      "id": "e0042195aaa3",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-22T20:43:51+00:00",
+      "snippet": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
       "id": "b187327a0395",
       "title": "Truist HR head is latest exec to depart amid Lyons’ revamp",
       "url": "https://www.americanbanker.com/news/truist-hr-head-is-latest-exec-to-depart-amid-lyons-revamp",
       "source": "American Banker",
       "date": "2026-12-22T19:24:10+00:00",
       "snippet": "Kimberly Moore-Wright, Truist’s chief human resources officer since 2019, is leaving the regional bank, which is undergoing big changes under new CEO Mike Lyons.",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "092768c80bbb",
+      "title": "NCUA Gives CU Marketers Room to Maneuver - CUTimes",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQbkhXdGliLXpmTzdOTEhoQWNxem1TMEJFSUZFY1ZMZUpNaFh4QmNhaWg0WWVUYVF4WTFRLU41dG9TeHNXNWRTblV5ZGpqN1hTQWZOeDBZMUVNQnJsWEFJc3ZMeU1MZzczN19jOHVybFRVUVk5SUktRjRwVGs?oc=5",
+      "source": "NCUA",
+      "date": "2026-12-22T19:04:41+00:00",
+      "snippet": "NCUA Gives CU Marketers Room to Maneuver CUTimes",
+      "competitors": [],
+      "category": "regulatory"
+    },
+    {
+      "id": "7bc41dd72735",
+      "title": "Things MCP",
+      "url": "https://www.producthunt.com/products/things",
+      "source": "Product Hunt — AI",
+      "date": "2026-12-22T18:59:34+00:00",
+      "snippet": "Let your AI assistant organize your to-dos in Things Discussion | Link",
       "competitors": [],
       "category": "ai-news"
     },
@@ -118,6 +518,16 @@
       "source": "American Banker",
       "date": "2026-12-22T18:16:11+00:00",
       "snippet": "Bank First’s longtime CEO, Mike Molepske, is planning to step down, but he may take as long as four years to hand the company’s reins to President Tim McFarlane.",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "732817cc575c",
+      "title": "Ideogram 4.6 Layerize",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "source": "Product Hunt — AI",
+      "date": "2026-12-22T17:38:42+00:00",
+      "snippet": "Turn any flat image into editable layers, text included Discussion | Link",
       "competitors": [],
       "category": "ai-news"
     },
@@ -182,32 +592,12 @@
       "category": "ai-news"
     },
     {
-      "id": "03cf0811938b",
-      "title": "Cutting Red Tape: America’s Credit Unions Backs Latest NCUA Regulatory Relief Efforts - CU Today",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGdvNV9yUWl3cWhLSjFxUm0wa2taN2g5eGdmdlZJQkZ0SjdUMmh1UkFldnpSSzh0bW9qLWdPanJwYUZ3a3R5SlY2WnRvYi1DeFpLdTBnVTgyMXhFSVhwN05ES19lWHJESEcwcEtjZkNqcmxoUExRZ0k0d05sa2NCTVB3amNwX3Y5dHFWNU5FajkyTmhheUdMZ0UxM3Y1NjJpYy1WeFdzOHB6cVpiNkFMREkxbUxxYnJaQkxOOEZB?oc=5",
-      "source": "NCUA",
-      "date": "2026-12-22T16:11:05+00:00",
-      "snippet": "Cutting Red Tape: America’s Credit Unions Backs Latest NCUA Regulatory Relief Efforts CU Today",
-      "competitors": [],
-      "category": "regulatory"
-    },
-    {
       "id": "cc88173de15b",
       "title": "Tell HN: Box.com Support Breach",
       "url": "https://news.ycombinator.com/item?id=51008667",
       "source": "Hacker News",
       "date": "2026-12-22T16:04:36+00:00",
       "snippet": "This was the communication sent: We are writing to inform you about an incident involving an external, third-party vendor that Box uses to provide customer support. What happened Between December 12, 2026 and December 15, 2026, an unauthorized party, using advanced agentic methods, gained access to a limited number of…",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "b9f01316b1c1",
-      "title": "BVA, Wells Fargo, and HSBC set AI agent rules - The Paypers",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRzV2VUZJSzl3Y1BnQkNEdWVsZXktTl9NUmg3TnJWa21qSHBBa1gxUWRXMlM3WDlnMTZycUlWNUhGNEpzVzVIRXJVZmtId3V4VXNnTXlXR0FjNC1ZeVp2VHFvbjhWaGdUWFllUnd3ZFlBSjZmdjVSS3dwOWE2RUJrdGRXSXd4NUUyeVcxYzlILXU0QlVqUUJfOTB5OHV4S1dNbmItVVdn?oc=5",
-      "source": "Google News",
-      "date": "2026-12-22T15:45:29+00:00",
-      "snippet": "BVA, Wells Fargo, and HSBC set AI agent rules The Paypers",
       "competitors": [],
       "category": "ai-news"
     },
@@ -272,16 +662,6 @@
       "category": "ai-news"
     },
     {
-      "id": "e265ba514429",
-      "title": "Datos Insights Warns of Industrial-Scale AI Fraud and the Rise of Consumer AI Agents in 2027 - FF News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUFZbTBLVzlDR2lZdFFsRVVOVk9JUmctS1UwQ2hNOGlVTVZKQkZOZGFvZHVFMUM1bFJTcURQTnZTc1hiMlV3OW4tQ05vMWEzTmVoNjRDS2RLS0p2WG82TU1hU25QckstNkJBLTBWckRhSFhsWVhLVmp3enJKeUtGcEpKRTA0ZzB2NjZLZVpMMlllM3gyZUtEeWVXQm45SmZMeWJlMFNBUEw4TDBQT0dUNmlQdw?oc=5",
-      "source": "Google News",
-      "date": "2026-12-22T13:53:34+00:00",
-      "snippet": "Datos Insights Warns of Industrial-Scale AI Fraud and the Rise of Consumer AI Agents in 2027 FF News",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "d05be3d6fa62",
       "title": "US tech stocks rebound but 5% Treasury yields challenge equity valuations - Wealth Professional",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY290QjJ4LUttNHhVYl81c3lZUmlONEtVZnJPMDhoWG1sU3JaUlZlbW9kNWtMeHlfYUlPelVJRmM5VHhFS0gyaUZoNm1jZm1EbUJUUFN0V3BHNlp0aWoybDJMcU5jcHFSVWJjdTh1TmZuN3Zic0ZvZHg5T0NYelZtdGNFLXBPT2ZvYWcwa1RlOVlzeWo2ckpuMW01OUhBa1ZpQmg3R3lrbEFiaWhwUkdxTzZCQ2NfdnJ0cms1c2xvdm5lbFZkcnMwQlMtaFI?oc=5",
@@ -302,12 +682,22 @@
       "category": "ai-news"
     },
     {
-      "id": "1bb0eeb282dc",
-      "title": "Banks can still serve communities despite fair lending rollbacks",
-      "url": "https://www.americanbanker.com/opinion/banks-can-still-serve-communities-despite-fair-lending-rollbacks",
-      "source": "American Banker",
-      "date": "2026-12-22T12:30:00+00:00",
-      "snippet": "The federal government’s efforts to rewrite the rules of fair lending have created confusion and uncertainty. But banks can continue to serve communities in need, building relationships that will outlast the current regulatory environment.",
+      "id": "df35061ef1a3",
+      "title": "Cherrypick",
+      "url": "https://www.producthunt.com/products/cherrypick-2",
+      "source": "Product Hunt — AI",
+      "date": "2026-12-22T13:29:56+00:00",
+      "snippet": "Turn visual references into AI-ready design instructions Discussion | Link",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "da8c930b03e5",
+      "title": "Perplexity Search API",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "source": "Product Hunt — AI",
+      "date": "2026-12-22T12:40:21+00:00",
+      "snippet": "Fast web search for AI agents, rebuilt on 100B+ documents Discussion | Link",
       "competitors": [],
       "category": "ai-news"
     },
@@ -352,16 +742,6 @@
       "category": "ai-news"
     },
     {
-      "id": "343daa628cbb",
-      "title": "Treasury Rates Today: December 21, 2026 - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-      "source": "Treasury",
-      "date": "2026-12-22T09:25:07+00:00",
-      "snippet": "Treasury Rates Today: December 21, 2026 Forbes",
-      "competitors": [],
-      "category": "regulatory"
-    },
-    {
       "id": "bee6a3f357a2",
       "title": "Trade Groups File Comment Letters in Support of Three NCUA Proposals - Credit Union Daily",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbWhUVlFQTjR5cndMQ1dIc05Yb2Y2LVMzQ2lrUGwxQ3ItRUkzSXI2azVRdVYyOV9LSDRBY0drUjZJcFpuS1pnXzJpbHRUdjJ1dFZkOWhldndZSTdrMkljUXBTT3pJWHZ2Rjd1aENFRzVTWDFON2EzTVFDT0V5VzJhZWNxRTMwd3Zh?oc=5",
@@ -388,6 +768,26 @@
       "source": "Treasury",
       "date": "2026-12-22T08:42:47+00:00",
       "snippet": "10-year yield remains above 5% as investors look ahead to a key inflation gauge CNBC",
+      "competitors": [],
+      "category": "regulatory"
+    },
+    {
+      "id": "d2c12f56af88",
+      "title": "Playyy",
+      "url": "https://www.producthunt.com/products/playyy",
+      "source": "Product Hunt — AI",
+      "date": "2026-12-22T07:01:36+00:00",
+      "snippet": "Create editable designs, decks & sites on one AI canvas Discussion | Link",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "29785a2cc767",
+      "title": "Encouraging NCUA’s effort to remove outdated requirements - America's Credit Unions",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRXFvUzB6UnlVSXE5MDFEQ29keW8yeTFEZ2tvYjRBaWQ5Y0RvM2J1NHJBVjlwRzJqSjFtUzIzZUlrQXNHeWRPTFk3aURNcmtqeW5VanE0dU5UMXZFaDlNT2MwQVo5bjl2QkFSV3Q2VzRhSXg1dldVM1V6WklRUTV3dmI1dDVnVGhPNEVVU0ZVeTAyekVMLXU4YTFVUUdlVW1pUXRNLXZjZm1qUQ?oc=5",
+      "source": "NCUA",
+      "date": "2026-12-22T05:24:11+00:00",
+      "snippet": "Encouraging NCUA’s effort to remove outdated requirements America's Credit Unions",
       "competitors": [],
       "category": "regulatory"
     },
@@ -422,12 +822,12 @@
       "category": "ai-news"
     },
     {
-      "id": "046225ea5cd0",
-      "title": "Cyberattacks could help drive the case for more bank M&A",
-      "url": "https://www.americanbanker.com/news/cyberattacks-could-help-drive-the-case-for-more-bank-m-amp-a",
-      "source": "American Banker",
-      "date": "2026-12-22T01:00:00+00:00",
-      "snippet": "Amid the recent uptick in cyber incidents, the upward pressure of cyber-related costs may help spur more bank deals in the new year, according to some analysts.",
+      "id": "2ef3f91dd040",
+      "title": "Security executive says D.C.-area credit union faces 1.6 million attacks daily - Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcFp6bzAwd0tiSkd2c2NJdktNa1BuWEJycVd3cUNTTGZkV01yMV84M3A5dGxDYjJ6bmtPOGdmU2ZPNV9PS0daaFFyeWxCLVZNTUR6YW04UGZZOGR1VFhJS3VqbThGMmZkYzBZeW82d0dLU3ZMQ2tLd2xQMTNJMU82SFpyQXJmeXh1LUlWY3pweHlXT3FUaHdySzRyb1lielhGb2VuNmJSYXdrYUZteDk1QQ?oc=5",
+      "source": "Google News",
+      "date": "2026-12-22T00:30:00+00:00",
+      "snippet": "Security executive says D.C.-area credit union faces 1.6 million attacks daily Superpower Daily",
       "competitors": [],
       "category": "ai-news"
     },
@@ -440,36 +840,6 @@
       "snippet": "DC-area credit union attacked 1.6 million times a day amid increase in AI-powered bank attacks FOX5 Vegas",
       "competitors": [],
       "category": "ai-news"
-    },
-    {
-      "id": "d0af0b4e4dda",
-      "title": "AFC pushes back on NYC’s proposed chatbot rule",
-      "url": "https://www.americanbanker.com/news/afc-pushes-back-on-nyc-s-proposed-chatbot-rule",
-      "source": "American Banker",
-      "date": "2026-12-21T23:27:45+00:00",
-      "snippet": "The trade group requested changes to a proposed rule that would require firms like banks and fintechs to disclose or adjust their use of AI in customer service.",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "b3311a66ab84",
-      "title": "Banks gain revenue from remote advice — but risk losing clients",
-      "url": "https://www.americanbanker.com/news/banks-gain-revenue-from-remote-advice-but-risk-losing-clients",
-      "source": "American Banker",
-      "date": "2026-12-21T23:26:20+00:00",
-      "snippet": "Thanks to call centers and other remote channels for dispensing financial advice, banks have made steady progress toward reducing the average number of households served by their advisors. But the gains have so far been concentrated in larger institutions, raising concerns that smaller banks and credit unions could be…",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "7b6a29b0639e",
-      "title": "Gold drops again as U.S. 10-year Treasury yield rises to near two-week high - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVW1OR0FybkJFOWFFcmNKdUZvYWh2ZndOVkNoY0xEQjczaENIT29Ga3JwSXUwYldKSEprWEZpajJCOXJpSXBlckdUcThyNUhqTHZmVWV3RURKbkg4WmdOZFRXcHp4RFNxc2dqN2lkSE9GbVUtQ0dlcHowMFRrZ3FRRUZaSm1NM2lBNEdsQmRlUEtjWnN2Y1dQalpqTjR6Z3lxT0F6Q0d2OXc1bGVIWlVuZlRWbFdDRnZMNUlUcUJObVNFYUhoUzNqZ3pSSW5TaThXY3Jv?oc=5",
-      "source": "Treasury",
-      "date": "2026-12-21T22:30:36+00:00",
-      "snippet": "Gold drops again as U.S. 10-year Treasury yield rises to near two-week high TradingView",
-      "competitors": [],
-      "category": "regulatory"
     },
     {
       "id": "6c315dff84dc",
@@ -512,32 +882,12 @@
       "category": "regulatory"
     },
     {
-      "id": "673f6324a12f",
-      "title": "Fed caps GSIB surcharge at 2026 level ahead of new rule",
-      "url": "https://www.americanbanker.com/news/fed-caps-gsib-surcharge-at-2026-level-ahead-of-new-rule",
-      "source": "American Banker",
-      "date": "2026-12-21T21:38:26+00:00",
-      "snippet": "By a vote of 4-3, the Federal Reserve Board agreed to keep the capital requirement applied to the largest banks in the country at or below their current level until the new framework goes into effect in 2028.",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "e59a92f27f2a",
       "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
       "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
       "source": "TechCrunch AI",
       "date": "2026-12-21T21:35:40+00:00",
       "snippet": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "738e17e52967",
-      "title": "Block admits Cash App dropped a partner bank’s fraud rules",
-      "url": "https://www.americanbanker.com/news/block-admits-cash-app-dropped-a-partner-bank-s-fraud-rules",
-      "source": "American Banker",
-      "date": "2026-12-21T21:34:07+00:00",
-      "snippet": "The company agreed that in April 2020 Cash App removed card and address checks its bank required, as it pushed to sign up customers for direct deposit.",
       "competitors": [],
       "category": "ai-news"
     },
@@ -560,16 +910,6 @@
       "snippet": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "competitors": [],
       "category": "regulatory"
-    },
-    {
-      "id": "535f4d1b540a",
-      "title": "Taktile and Community Bank Partner to Transform Business Lending with AI Agents - FF News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0JXcU1SSERGQzRQNWhFZGE3RUIwZzJrejVJLWZ1UG9pX0E2b3pzRkJnX19RS0Mwb3ZEMmtNNm54UER5RGk2TG54ajNlbEZmVW1DNGxxWnVLRnNvVTJfM2c4SVk1ZGI3WTRzZzd0clZfX0lkZ3p6Qk1EeUxPVGlqZzRsMzhxeFZvVUNBeVpNNVBtOWM4VEpYTVU4LTI5c0J6M1BGUnZqd3NFWE9QbHRFN2ZTSQ?oc=5",
-      "source": "Google News",
-      "date": "2026-12-21T20:53:13+00:00",
-      "snippet": "Taktile and Community Bank Partner to Transform Business Lending with AI Agents FF News",
-      "competitors": [],
-      "category": "ai-news"
     },
     {
       "id": "b9dec8dd1f1e",
@@ -598,16 +938,6 @@
       "source": "Product Hunt — AI",
       "date": "2026-12-21T19:59:41+00:00",
       "snippet": "More control over video, vocals, and tools. Discussion | Link",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "4210b33da30c",
-      "title": "PSECU executive focuses on improving member experience - Lehigh Valley Business",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fYnkzZk1US2pJeS0tSldmNFVVR1NwU0J1V0Exc0FyYjNBTXBBczBtTHlVa3NCNnUxMENLRzlENDR2T28xa1lPTy1Zd2tZeHVubTV2Tl93bjNzM3BGaGR1XzZjT2NYOHpDdDkxdXhETHd0VDEzNFF2T2V5RQ?oc=5",
-      "source": "Google News",
-      "date": "2026-12-21T19:44:30+00:00",
-      "snippet": "PSECU executive focuses on improving member experience Lehigh Valley Business",
       "competitors": [],
       "category": "ai-news"
     },
@@ -722,16 +1052,6 @@
       "category": "regulatory"
     },
     {
-      "id": "855753ea2771",
-      "title": "US Treasury finalizes whistleblower reward program; payouts begin in June - MLex",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jeTFWQWVIR0x1LWUxeHNRWTF6SGpaOHk3blpETkgza21LRk9vbnFLUGk4QTB6TFJLeUxUeklhYVA5NFV2N1ZXLTZELW9KMFoyZFlqbkozcjNTZ9IBWkFVX3lxTE9jeTFWQWVIR0x1LWUxeHNRWTF6SGpaOHk3blpETkgza21LRk9vbnFLUGk4QTB6TFJLeUxUeklhYVA5NFV2N1ZXLTZELW9KMFoyZFlqbkozcjNTZw?oc=5",
-      "source": "Treasury",
-      "date": "2026-12-21T17:34:00+00:00",
-      "snippet": "US Treasury finalizes whistleblower reward program; payouts begin in June MLex",
-      "competitors": [],
-      "category": "regulatory"
-    },
-    {
       "id": "b33bfcf78a3a",
       "title": "Ask HN: So, where is all the improvement?",
       "url": "https://news.ycombinator.com/item?id=50993690",
@@ -802,24 +1122,14 @@
       "category": "ai-news"
     },
     {
-      "id": "531836e6aaba",
-      "title": "'Buckle Up and Prepare': Credit Unions Face an Uncertain 2027 - CUTimes",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUzdaRHRuOU53X2hJTENjN05OYjg3VVVoMDF6VnJ6dnV3aDJTTXpPNUhkck02Q0ZnY2NRS1JURGlnMlhqdkthTXhlS3RYel8tcmV2bzJvQlpmdGhkRjdIdTBPRGlvSWpxRV9abi1hNUFWYVVFMzdoYjBsakVET2M4b1AzVDlYVzRoM2F2dHhaTktJYnQz?oc=5",
-      "source": "NCUA",
-      "date": "2026-12-21T15:51:43+00:00",
-      "snippet": "'Buckle Up and Prepare': Credit Unions Face an Uncertain 2027 CUTimes",
+      "id": "18661d54502a",
+      "title": "Mistral 5",
+      "url": "https://www.producthunt.com/products/mistral-7b",
+      "source": "Product Hunt — AI",
+      "date": "2026-12-21T16:03:01+00:00",
+      "snippet": "Open-weight frontier models for agentic and coding workloads Discussion | Link",
       "competitors": [],
-      "category": "regulatory"
-    },
-    {
-      "id": "f5ee6478f866",
-      "title": "'Critical but underutilized': Trump's Fed shelves its plan to fix the weak spot that helped sink Silicon Valley Bank - Investor Junkie",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXA1ZmJUNVhiT3hxX2c5V19OUURBcVdfTV9tR3NOa0RNTVVNb3NHSkZYVnpCTjBwalRLU3hfWEVBLWZwbFFIclFMT1pYWGxVRGpzWlhiSndzSG44eThBWEhSVEhJcUpvRFpfN3U3NFM0YjhBZ3VuM2lHTVY5ZnBSSjZxbmplTExZaXRySUxfMXQyRGN2eTlDbXFSZHNQTk9fTmRDVg?oc=5",
-      "source": "Treasury",
-      "date": "2026-12-21T15:31:16+00:00",
-      "snippet": "'Critical but underutilized': Trump's Fed shelves its plan to fix the weak spot that helped sink Silicon Valley Bank Investor Junkie",
-      "competitors": [],
-      "category": "regulatory"
+      "category": "ai-news"
     },
     {
       "id": "224a30ff1e2c",
@@ -840,16 +1150,6 @@
       "snippet": "NCUA Makes Credit Union AI Projects Eligible for Federal Grants Unite.AI",
       "competitors": [],
       "category": "ai-news"
-    },
-    {
-      "id": "854b66db56c3",
-      "title": "NCUA Makes Federal Funding Available for AI Adoption - CUTimes",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU2RFUG5xUVVaTUpndVUzcUd1al9fSHd5SnAtN2xGUHRvVmZVakZRYWJ5VlRpMklyWXFra2ZnSU9fbnMyc1NrcVo4UWFoVUZfR3ItU2xPYXl0WEljV0FwWS11Y3NHWUZtM3dCdnlwdGNUTDVtbnlsazZVRXZNSEt2alczSl9ZVEdzRUFkYQ?oc=5",
-      "source": "NCUA",
-      "date": "2026-12-21T15:11:41+00:00",
-      "snippet": "NCUA Makes Federal Funding Available for AI Adoption CUTimes",
-      "competitors": [],
-      "category": "regulatory"
     },
     {
       "id": "7e67fc606779",
@@ -910,16 +1210,6 @@
       "snippet": "",
       "competitors": [],
       "category": "ai-news"
-    },
-    {
-      "id": "afb6831d0186",
-      "title": "Gold and silver prices ease as Treasury yields breach 5%, investors await PCE data – Kitco AM Report - Kitco",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc3NJallGVFRBQUp4cmoxMGpHbE4yV3A2U0lMQ2V6WWIzVkJ0UEhRY0sxaXNSN1dvcWdCcGx2Mm9LMHM5UkZkZjkxVE5qd3A2RlNHX0RXTExUTVQ5RzZpTDRRR2pqQjBvQ2QxZFpvOTAzUlRlVHE0TGxBajRtWjZGVXlZbC1JOGN5Y2tDSWEteTlnRk9mdEIwcFdSbnM0dWtYX3B6cGpBX1BWMmY1d3ZpUEtVVEIzb3ctRlE?oc=5",
-      "source": "Treasury",
-      "date": "2026-12-21T13:49:27+00:00",
-      "snippet": "Gold and silver prices ease as Treasury yields breach 5%, investors await PCE data – Kitco AM Report Kitco",
-      "competitors": [],
-      "category": "regulatory"
     },
     {
       "id": "39b273840a8c",
@@ -1002,6 +1292,36 @@
       "category": "ai-news"
     },
     {
+      "id": "647a3f7b858b",
+      "title": "Arkansas Federal Credit Union hosts NCUA Chairman John Crews - CUInsight",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeVFfc29wZ3hRQ0pWMTFNSDNaaktOZXhMWmMwQzM1WVVmYTBOS0lLZG1fMlROb1hQZmdQTDZ3cnRqSHdadm5va1FkSEV3MlJvTThRdTQ5dzQxdjc0cXcyQlgzODZwNEl4czdwejhPN2s4YlhiUWpCcy0xX1Y2UWpTdmIzb3lrd1QzcGFjQ2VSaGtJcTYzT3VhbWVHOE1pWUp5VDhJ?oc=5",
+      "source": "NCUA",
+      "date": "2026-12-21T08:00:00+00:00",
+      "snippet": "Arkansas Federal Credit Union hosts NCUA Chairman John Crews CUInsight",
+      "competitors": [],
+      "category": "regulatory"
+    },
+    {
+      "id": "252fc50884c3",
+      "title": "Fusion Finance Deploys Neowise AI Voice Bot in 12 Languages - Elets BFSI",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYWjBQSVVlSTU0QXo0MkFJM19nWWt2MEZMdDc0bTZHTmFySHROd1ltUWw0T3dvOTFXWTFWc3lPUUREOFdLX2xyZEhjdEw1RlNGU0VZcmF4bHhQOUxMVkhWWWFoWkh6YVVQRWE2Z0Zn?oc=5",
+      "source": "Google News",
+      "date": "2026-12-21T08:00:00+00:00",
+      "snippet": "Fusion Finance Deploys Neowise AI Voice Bot in 12 Languages Elets BFSI",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "91d5b4b9f2d7",
+      "title": "DBS rolls out agentic AI to 350,000 corporate clients - Singapore Economic Development Board (EDB)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRmV2UTBiLUJaM1hMQ1dvS3oxQVRLeFdWRWk4emNUOGFWSm9uQ3ZxWXBLREtwVGNjRHM3MDlybTVfYlZNbWRmRlY4SGE3aG1KV0U3WWQ4NDgtTEF3Tnd3UmRGNXNZdllWV2JSOHU1QzF3TGxBSEpQODdUTnU3LTRpNGttdFcwQW1KZnV0MjFFZEN5dmFjVEJLYw?oc=5",
+      "source": "Google News",
+      "date": "2026-12-21T08:00:00+00:00",
+      "snippet": "DBS rolls out agentic AI to 350,000 corporate clients Singapore Economic Development Board (EDB)",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
       "id": "d63771b29446",
       "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays - CNBC",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEg5dC1LdEEyNFlQN1hYZzVMMk0teDJQdkIwbXkxOC1TRTNSZjhvX2NtamRIb01yaTJjY3k0NXE0RHBSRzdqc1BvYWZUTnJ0ODBvYU5DQUFXbjh6VmtObDZBcUYzRVdZdVJ5c2FjQ0hCUGFTOERpX3ZMOXJnUVZJTNIBhgFBVV95cUxPelJVVHpwaDUzV1lBODlveUJNNGhmT1RLUzhXMHN5RDRZeHJPdmVIZG5DdEw2T2hWSnV0VUhPbFliYkRVNHE0UVZ1NmdRNTZVQm9vZ1AzSTdfLVU2Q2xPWUdZYXJkVkZpU3JsYTJSWFZHRGlpTGNOUWxFVl81MndzWE5PcHh3dw?oc=5",
@@ -1062,6 +1382,16 @@
       "category": "ai-news"
     },
     {
+      "id": "bf34297dccbd",
+      "title": "Browser use Permission Layer for agents",
+      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
+      "source": "Product Hunt — AI",
+      "date": "2026-12-20T23:08:44+00:00",
+      "snippet": "De-risk browser use for your agents Discussion | Link",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
       "id": "6a6dbee72b90",
       "title": "Why does RAG based on embeddings fail to count data at all?",
       "url": "https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/",
@@ -1072,62 +1402,12 @@
       "category": "ai-news"
     },
     {
-      "id": "143ff2aac2f8",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-20T21:48:42+00:00",
-      "snippet": "\"If it replaces human creativity, then there's a problem.\"",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "49ca8cf61894",
-      "title": "US Senate passes new chip export controls",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-20T21:05:06+00:00",
-      "snippet": "The House could take up the bill on Monday.",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "c9d50429debe",
       "title": "Raycast Agents",
       "url": "https://www.producthunt.com/products/raycast",
       "source": "Product Hunt — AI",
       "date": "2026-12-20T18:44:55+00:00",
       "snippet": "Run Claude Code and Codex in one Mac app Discussion | Link",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "785c9b2de5ec",
-      "title": "Descript Expand Frame & Erase",
-      "url": "https://www.producthunt.com/products/descript",
-      "source": "Product Hunt — AI",
-      "date": "2026-12-20T17:57:35+00:00",
-      "snippet": "Reframe videos and remove objects without a reshoot Discussion | Link",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "cee1e5aefc12",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-20T17:26:34+00:00",
-      "snippet": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "42e318dc95ba",
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-20T16:10:00+00:00",
-      "snippet": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
       "competitors": [],
       "category": "ai-news"
     },
@@ -1162,6 +1442,16 @@
       "category": "ai-news"
     },
     {
+      "id": "786307be2968",
+      "title": "TraceX",
+      "url": "https://www.producthunt.com/products/tracex",
+      "source": "Product Hunt — AI",
+      "date": "2026-12-20T09:21:54+00:00",
+      "snippet": "Record a bug, get the root cause and the fix Discussion | Link",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
       "id": "954cd96c2877",
       "title": "Kookmin Bank Uses AI to Block Record 183.2 Billion Won in Voice Phishing - Seoul Economic Daily",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMzMzcmF6TVBMNkx0cm1feVNjRVNXdHFFdmxlZU1WRFhBQW9oa3lRRmdUMkR0Vlc1cVluU2VKMFJ5cGVqLXZFVlBIVGZGSjlpZEVhV2RBc0hFOUhDdmZZTU8zQ0U4eTYtX3NpN1lOTHRPM3NxanoxMnNqZ3BlZHlTQ0RSQm1CZVREaXFuQ0FkNGUyblg0TUo1NzhBbmdUTjA?oc=5",
@@ -1172,12 +1462,12 @@
       "category": "ai-news"
     },
     {
-      "id": "5d48dffb5963",
-      "title": "Tarry",
-      "url": "https://www.producthunt.com/products/tarry",
+      "id": "a4eeaff75e07",
+      "title": "Statefold",
+      "url": "https://www.producthunt.com/products/statefold-2",
       "source": "Product Hunt — AI",
-      "date": "2026-12-20T06:19:19+00:00",
-      "snippet": "A personal assistant that runs the AI on your own PC Discussion | Link",
+      "date": "2026-12-20T08:33:55+00:00",
+      "snippet": "Run Claude Code, Codex and more in the cloud, on your plan Discussion | Link",
       "competitors": [],
       "category": "ai-news"
     },
@@ -1188,16 +1478,6 @@
       "source": "Google News",
       "date": "2026-12-20T02:43:29+00:00",
       "snippet": "Behavioral Signals yespress.io",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "5faa54a1e01d",
-      "title": "Year of Travel",
-      "url": "https://www.producthunt.com/products/year-of-travel",
-      "source": "Product Hunt — AI",
-      "date": "2026-12-20T02:30:17+00:00",
-      "snippet": "Your year of travel, drawn on a globe Discussion | Link",
       "competitors": [],
       "category": "ai-news"
     },
@@ -1364,16 +1644,6 @@
       "category": "ai-news"
     },
     {
-      "id": "6f6228258bca",
-      "title": "What Happens When You Share Your Bank Login With AI Agents | Banking Advice | U.S. News - U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVU4Z0hPNm5nekIwdE9wSWZweXR6cHBUY0w4QUdXaUxhNFVrUVpMOWpjWndvajhmak5QaUtEVkhOSEowaDlzZkhRNFg5TUpBOWs1SkNPTUU0QjVuOFZwSW1FUl9LTTBNOGVITWpKVFNvdG5aYUo1ejhNSC12TlUyQWQwZHlFR3J2NDhZS05JUzVnX24xQTI0TjNRenFobm8?oc=5",
-      "source": "Google News",
-      "date": "2026-12-18T18:39:23+00:00",
-      "snippet": "What Happens When You Share Your Bank Login With AI Agents | Banking Advice | U.S. News U.S. News & World Report",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "824d5e1fda25",
       "title": "Paying Podcasters to Improve Open-Weight AI for Conversational Hindi",
       "url": "https://zencastr.com/blog/paying-podcasters-to-improve-conversational-hindi",
@@ -1460,16 +1730,6 @@
       "source": "Finextra",
       "date": "2026-12-18T15:18:00+00:00",
       "snippet": "Block has agreed a $964 million settlement with the US Department of Justice over allegations that its Cash App payments service violated the Bank Secrecy Act by willfully failing to maintain an effective anti-money laundering programme.",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "a8709a23122f",
-      "title": "Aureum",
-      "url": "https://www.producthunt.com/products/aureum-3",
-      "source": "Product Hunt — AI",
-      "date": "2026-12-18T15:05:40+00:00",
-      "snippet": "Talk to satellites. Track what’s really happening on Earth. Discussion | Link",
       "competitors": [],
       "category": "ai-news"
     },
@@ -1566,22 +1826,22 @@
       "category": "ai-news"
     },
     {
+      "id": "79f533137c06",
+      "title": "edie",
+      "url": "https://www.producthunt.com/products/edie",
+      "source": "Product Hunt — AI",
+      "date": "2026-12-18T10:21:38+00:00",
+      "snippet": "Agentic video editor. Edit videos by just describing. Discussion | Link",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
       "id": "e90929e06270",
       "title": "Stablecoins can move in minutes. Getting the money into your bank account takes a day",
       "url": "https://www.finextra.com/blogposting/33823/stablecoins-can-move-in-minutes-getting-the-money-into-your-bank-account-takes-a-day",
       "source": "Finextra",
       "date": "2026-12-18T10:00:55+00:00",
       "snippet": "Author: A finextra community member",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "8a6f210bca7a",
-      "title": "DCUC Welcomes Reduced FCU Operating Fee & Renews Call for Longer Exam Cycles for Some CUs; ACU Urges CFPB to Clarify Issue Around AI Agents - Credit Union Daily",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUN4U0loNDNUSjR1Wm53dTZMaFhYNWhxeUtBNzZxZ3BxT1lIZlJlZVNDYW5qSWtDQ3k0OHFaazF6YkNwZ3I4MThPc3p3Q1JFVmhscU5DTFFINDFUd25EZzRrZDdEREZSV3BOT0x3UUdrR0VLQlM1Y20ycm1iTmNHQXA2YlBkQnBwbG5jQ3NjUGVGWlBIZmxkN2kwM2h4ZTZRREpITTZvSGFLbTg?oc=5",
-      "source": "Google News",
-      "date": "2026-12-18T09:49:59+00:00",
-      "snippet": "DCUC Welcomes Reduced FCU Operating Fee & Renews Call for Longer Exam Cycles for Some CUs; ACU Urges CFPB to Clarify Issue Around AI Agents Credit Union Daily",
       "competitors": [],
       "category": "ai-news"
     },
@@ -1636,6 +1896,16 @@
       "category": "ai-news"
     },
     {
+      "id": "652580abb660",
+      "title": "YoLearn Live Tutor",
+      "url": "https://www.producthunt.com/products/yolearn-voice-tutor",
+      "source": "Product Hunt — AI",
+      "date": "2026-12-18T01:03:13+00:00",
+      "snippet": "Live AI tutors who talk, sketch & teach from your textbooks Discussion | Link",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
       "id": "aa857f3599db",
       "title": "Lloyds tackles data poverty with refurbished phones to help people access online services",
       "url": "https://www.finextra.com/newsarticle/48916/lloyds-tackles-data-poverty-with-refurbished-phones-to-help-people-access-online-services",
@@ -1676,14 +1946,14 @@
       "category": "ai-news"
     },
     {
-      "id": "130e3dbfe11b",
-      "title": "Hue",
-      "url": "https://www.producthunt.com/products/hue-5",
-      "source": "Product Hunt — AI",
-      "date": "2026-12-17T20:33:13+00:00",
-      "snippet": "Test your AI agent in simulated Gmail, Slack and more Discussion | Link",
+      "id": "e998c60ac8b7",
+      "title": "NCUA Offers Diversity Self-Assessment For Credit Unions - Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPazd4NnZuSUdFWHVDZFFmYXJnSjBTYkZkVkRYNEE0Z3dZSDJIT25qV0xQQVZZQmtFRFVmdmlxQWNLOXhFRWJWT3VMLUdxdjZ5NlRMU2xtRDFzcHBnOXZLTkQ1MHlleDkycGNVUmt3ekNkckZsRGx3eEtOdncwR2VkNnhqMGlnVUF4UW10RUVzbnhtZ2tBeU1vQ0VHUjJuV0VWbUt5UGRUU3phNEhfOHVmV0pocWxCLS1BdkRJaUcxUHJteVVsNF95YVl1M0Q?oc=5",
+      "source": "NCUA",
+      "date": "2026-12-17T21:10:52+00:00",
+      "snippet": "NCUA Offers Diversity Self-Assessment For Credit Unions Legal 500",
       "competitors": [],
-      "category": "ai-news"
+      "category": "regulatory"
     },
     {
       "id": "93768021387f",
@@ -1756,16 +2026,6 @@
       "category": "regulatory"
     },
     {
-      "id": "e94fdb474d9b",
-      "title": "NCUA Announces 4 Final Rules as Part of Deregulation Project - Credit Union Daily",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcjU4d21XTzFidDl5R05kMlBtWjNNT0EyUjVfMnRIYmFPVWhaeVRxSmFxU0dPMTJqOXZ3RmszU1ppTmtvcXk5RkdpckJRWkVMMGJsTXpUdXJuNFV0a1NaVmliQ1paVXJHUW04cWN1eG9fYUtYdnoyM0l1OVVmblRjYnhLMV9IVXJSVUJCRUVTbw?oc=5",
-      "source": "NCUA",
-      "date": "2026-12-17T18:19:37+00:00",
-      "snippet": "NCUA Announces 4 Final Rules as Part of Deregulation Project Credit Union Daily",
-      "competitors": [],
-      "category": "regulatory"
-    },
-    {
       "id": "972058830c8c",
       "title": "Muse Realtime Voice",
       "url": "https://research.meta.ai/blog/muse-realtime-voice",
@@ -1802,16 +2062,6 @@
       "source": "Hacker News",
       "date": "2026-12-17T17:16:13+00:00",
       "snippet": "Sudoer is a vim-first IDE that blends agentic CLIs, Neovim, and other terminal apps with an actor-driven workflow engine. Deterministic work runs as flows, text-based actor graph definitions, so token spend stays focused on generative tasks. Actors are Rust types or WASM modules serving as feeds, filters, functions, f…",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "0803a5ff41a6",
-      "title": "EmbeddingGemma for Biomedicine",
-      "url": "https://www.producthunt.com/products/google",
-      "source": "Product Hunt — AI",
-      "date": "2026-12-17T17:01:54+00:00",
-      "snippet": "Google's open biomedical embeddings, from 270M parameters Discussion | Link",
       "competitors": [],
       "category": "ai-news"
     },
@@ -1918,26 +2168,6 @@
       "category": "ai-news"
     },
     {
-      "id": "06357d47a979",
-      "title": "Klover brings BNPL beyond the checkout page",
-      "url": "https://www.finextra.com/pressarticle/111993/klover-brings-bnpl-beyond-the-checkout-page",
-      "source": "Finextra",
-      "date": "2026-12-17T14:00:00+00:00",
-      "snippet": "Klover Holdings, Inc. (“Klover”), a financial technology company focused on helping consumers manage their everyday finances, today announced plans to launch Dap (Divide Any Purchase), a new buy now, pay later (“BNPL”) platform designed to give consumers greater flexibility and visibility into how they pay for everyda…",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "df1761f3d6d9",
-      "title": "Paystand unlocks commercial stablecoin adoption across B2B payment network",
-      "url": "https://www.finextra.com/pressarticle/112000/paystand-unlocks-commercial-stablecoin-adoption-across-b2b-payment-network",
-      "source": "Finextra",
-      "date": "2026-12-17T13:27:00+00:00",
-      "snippet": "Paystand, the world's leading agentic B2B payments network, today announced the launch of an Operating Account powered by its own stablecoin, USDb, for more than 1,000 enterprise companies moving over $10 billion annually.",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "9290e57d94f8",
       "title": "ChatGPT's Skydive desktop voice control is a wild glimpse of the future",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
@@ -1946,6 +2176,16 @@
       "snippet": "",
       "competitors": [],
       "category": "ai-news"
+    },
+    {
+      "id": "ddd67edd1aea",
+      "title": "What NCUA’s stablecoin rule means for CUSO investment limits - CUInsight",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeTRkSnI0NWpZaXZDLUdFcVNjeHB2REpKbzNVUm8xM2luU1pwSnNFWGJDRk4zb3hpRU5QdHYyb0JQUkJWb3pqMTR1b19ncXRQWjdReWVuVUt6Vlp2c1VvODM1OG9QT2J5WFlkdW1oWG40TEVEY1JoZDVTUkRQS3d5MnBJUnZfclp2RENxdHFURQ?oc=5",
+      "source": "NCUA",
+      "date": "2026-12-17T11:56:22+00:00",
+      "snippet": "What NCUA’s stablecoin rule means for CUSO investment limits CUInsight",
+      "competitors": [],
+      "category": "regulatory"
     },
     {
       "id": "de43acafa773",
@@ -2000,16 +2240,6 @@
       "category": "ai-news"
     },
     {
-      "id": "544ca43649f5",
-      "title": "Lake Browser",
-      "url": "https://www.producthunt.com/products/lake-browser",
-      "source": "Product Hunt — AI",
-      "date": "2026-12-17T05:21:22+00:00",
-      "snippet": "Private iPhone browser where your data + AI stays on device Discussion | Link",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "83765c0b6ac7",
       "title": "OpenAI's Jalapeño posts up to 17x Vera Rubin's efficiency in agentic test",
       "url": "https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/",
@@ -2020,24 +2250,24 @@
       "category": "ai-news"
     },
     {
-      "id": "08c0c20d36c0",
+      "id": "23e60b01ddf3",
       "title": "AI Could Expose Credit Union Data Leaders Didn’t Even Know Was Accessible - CU Today",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa0JNVTZaZ2ktbmI4Sk9PaFVENkk0Q3ZtUEZhdlk3dGlGZXZ6WHpReXdCVFhkclV6Q3duY19meDc3aTZIWjZMNDN0WjhWLTVZcFFNdVduUFpVVzFSdnU2WXJaSUwxTk9lYXhodTQtUjVYRGZia0ZuSlAwRmtyRmdaN2lrbVZTZVlwSFdUc1ZzZ3N4TzF3NGdQVGpPNncyYkpQQWxHWnNhTTF3bm5fY1k0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRXBNSWp3RnBnbXJGVmtwWTlUZmFZRjJ6enB0R2VIM3BiV2taUnFkMTRwVE5DWkxvOG5fb0p6N3pZcUh0U2M0TmpDUVhSczNYZDBoNXZBb2cyZEFrWHdUcHhuZlgtc0RSTjhQS1dYTWMwYWllcU5lWHJ4azJmVG10NFMybWZJeFN3V3hxUXIzWlRoaTVmSkI3aVFMZFJzSWJoNENJYlJoQjIxVC1kOGoxemo1dHN6QQ?oc=5",
       "source": "Google News",
-      "date": "2026-12-17T01:14:23+00:00",
+      "date": "2026-12-17T01:16:49+00:00",
       "snippet": "AI Could Expose Credit Union Data Leaders Didn’t Even Know Was Accessible CU Today",
       "competitors": [],
       "category": "ai-news"
     },
     {
-      "id": "7e2abee8d09e",
-      "title": "Coinflow raises $42m",
-      "url": "https://www.finextra.com/newsarticle/48909/coinflow-raises-42m",
-      "source": "Finextra",
-      "date": "2026-12-17T00:01:00+00:00",
-      "snippet": "Global payments infrastructure company Coinflow has raised $42 million in a funding round led by HSG, with participation from Cohen Private Ventures and Lightspeed Faction.",
+      "id": "3511432d5f71",
+      "title": "DCUC Backs Third-Party Risk Guidance, Urges NCUA To Train Examiners - CU Today",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY2NVSjNOczIwbmdma2V0QWctbUxfWXEzREhJaklNUmRIOWNYRTBNcC14MFQ2a2NTQk9vU09nS192SzNodC1uZ1BfWnVadWpRTkdfVUdMMnJ5amV5dHc0NXVXRjBnRUx3MWM2TUh3NTBqNDQ0WWpYaGptMVJYM0hYOXlRWTR1U3FtaHM0MTdSZFluem1TQkx5QURVS1U3TFFpQW5CSVdR?oc=5",
+      "source": "NCUA",
+      "date": "2026-12-17T01:14:23+00:00",
+      "snippet": "DCUC Backs Third-Party Risk Guidance, Urges NCUA To Train Examiners CU Today",
       "competitors": [],
-      "category": "ai-news"
+      "category": "regulatory"
     },
     {
       "id": "33479b4eb14d",
@@ -2046,16 +2276,6 @@
       "source": "Hacker News",
       "date": "2026-12-16T23:02:25+00:00",
       "snippet": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a…",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "efa0f0b5f97f",
-      "title": "MDT and OnTrac AI Launch Strategic Roadmap for Credit Union AI Implementation - FF News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWgzQUU3QUxtdllSTUN3RmNobS1sd1Z6ZnZybVZhWWxnSUdPZE41RzN4ZlNnUHpfVVlxU25oREs4VDFpUUZNTzMwWlQtWUsxMFJCR3ZUMWhHOTZkeVlpVUZ0MVpwWUZWeUpaVFlqTzVkNk9pVHg2Y3d0bThEc0xLTEowTnMtRGEyNEJSaF9oRG91VHZaV2ZzNkJ4SjlHV21OWXVmMzlJdFlKTHdhR1lrMm51VQ?oc=5",
-      "source": "Google News",
-      "date": "2026-12-16T21:26:45+00:00",
-      "snippet": "MDT and OnTrac AI Launch Strategic Roadmap for Credit Union AI Implementation FF News",
       "competitors": [],
       "category": "ai-news"
     },
@@ -2080,16 +2300,6 @@
       "category": "regulatory"
     },
     {
-      "id": "d9795b31b9f1",
-      "title": "Sponsored content: Eastman Credit Union: How to recognize & avoid AI scams - WJHL",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWx4MEF2aUVlX3FYMmxPekxXOXlhUGxoSTJYcTU2elNBT2NLRXJRZWFhVkJuamtJams0eklsRWM3QjFtYktfcWt1Sy1YLXhtdTZ4WEgyZ18yZEZpdm9vVmdYWm1VSm16RXNaUU02RUg4bFhFY2dpa1RqX1M5MnViNTVMckpNc0lKR2N6LVFQZ25NRGwxSGpXR3FaUy1TOFhpYkZ6VUtXWWR5RDQ?oc=5",
-      "source": "Google News",
-      "date": "2026-12-16T16:24:58+00:00",
-      "snippet": "Sponsored content: Eastman Credit Union: How to recognize & avoid AI scams WJHL",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "0a56d10f8e8b",
       "title": "Ask HN: Any trick to get AI Bots to pronounce an unusual first name correctly",
       "url": "https://news.ycombinator.com/item?id=50921765",
@@ -2110,12 +2320,32 @@
       "category": "ai-news"
     },
     {
+      "id": "4964e0763a27",
+      "title": "MDT and OnTrac AI Release White Paper Offering Credit Unions a Practical Path From AI Interest to Measurable Impact - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQ3B6VlBnSGtFZXR5bUdZVEhaX0ZWT256Q0JtUVFaR3h6allYMjlIVlBfOElmV3lWUXpEaHBTNkV4X001OVNEQU5Nc19FSm9YbGhQTE1UNXBpaldqQ3B1X0kwbGp2ZkpnbmQ2TjVZNTZabEdIeWhMTmdzS25USWFCYS1ZeFItRWtzT1FGOFZHNkJ4MjdXQi1qVUZBdUZobjRFVzlmeXZJY1JlY0ZtbUs1cDN4dmtMR0o4WEFBanBnVlNwRU16VHR0bUdSZ0tSZ1NXUVpsRWlxMXNPX19ZekM4NWVkWkpVcWNjNXotbHA3VHBxY0pRX1BpcHQwNDZUTTlrUlE?oc=5",
+      "source": "Google News",
+      "date": "2026-12-16T16:16:00+00:00",
+      "snippet": "MDT and OnTrac AI Release White Paper Offering Credit Unions a Practical Path From AI Interest to Measurable Impact Business Wire",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
       "id": "e389fd3b3974",
       "title": "AI in Banking Faces a Tipping Point on Agent Access",
       "url": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
       "source": "Hacker News",
       "date": "2026-12-16T15:56:47+00:00",
       "snippet": "",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "44d4146208ed",
+      "title": "State Regulators Target Agentic AI Risks - Global Finance Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tcF9uUUowckg1Zk15aFFwVS11bUZUOWo1bHlyaDg3blVTa09MMHh4YnV5bm0wVXZQaFhwUHp4OXRlbW5rTUpvTlp0M1dYQjhvVVBUbkNzOHBOOFlQR3JmZlF2UFF0MXgxSHlWS1Y1dk1fS2JWMVA2SU1R?oc=5",
+      "source": "Google News",
+      "date": "2026-12-16T14:55:09+00:00",
+      "snippet": "State Regulators Target Agentic AI Risks Global Finance Magazine",
       "competitors": [],
       "category": "ai-news"
     },
@@ -2170,12 +2400,12 @@
       "category": "ai-news"
     },
     {
-      "id": "23dcf78949b6",
-      "title": "FMSI Wraps Its Comeback Year With New Credit Union Clients, AI Analytics and Momentum Heading Into 2027 - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWkRMQldpdHVnTW9JY1NPbW1sbkRtdzV5WHhfNUpfRnR2UVNVSEZmZ0RQbkdNV09OQlBaYUk1encwLUFUc1p3MnRDOVVrOFV2d2J6bThUeFpqR29HaG9aRHM0QnFValZuZVpzblF1RFdWckVta1k4SVJuSGpDMG9RT0FmOXRsOFFPWHdlQ3Buemw2X3I0R1F5czFUSE5RTHdVOGE1dnBxVnlPRnJaZlRWcmpGTXJQTzlCTnZ2N0M1QmRrQUM2azdabzF2Y09KSnRBNDI1U3R5eXhqc0RRNTQwOGpCb2JHMnkwc3BV?oc=5",
+      "id": "76a960f554fa",
+      "title": "FMSI Wraps Its Comeback Year With New Credit Union Clients, AI Analytics and Momentum Heading Into 2027 - The Clarion-Ledger",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcmd4b0RmUVpvSTg5UHJrY21CSzdXallkclBOdndCZnhSTkhpUWk2dmNOMVVKRDBjZGtCNmVXamFGRVQ2WkdFUkUxMkhOZGFhTjNmd1lkZVJ5WElCVlh1SFlQUDRsc2ZScmtDYl9PUEQ5eEdmRkNWck10UUVXMmNBS0J3NEFwQ2h0SmlLWXl2SnhQajRuYU5NSUliUXctOHNHcHlQNGtna2daSXI0dnAzaVA4MGpJek9CTkROYUNBNVA5a210X1RHbVVDZWdKRllNcmJOZHZIQ2JaYVE1Z0lxWDFvbVBUd2lKT0pKcGVhZ2g0dw?oc=5",
       "source": "Google News",
-      "date": "2026-12-16T00:48:42+00:00",
-      "snippet": "FMSI Wraps Its Comeback Year With New Credit Union Clients, AI Analytics and Momentum Heading Into 2027 The Columbus Dispatch",
+      "date": "2026-12-16T01:07:42+00:00",
+      "snippet": "FMSI Wraps Its Comeback Year With New Credit Union Clients, AI Analytics and Momentum Heading Into 2027 The Clarion-Ledger",
       "competitors": [],
       "category": "ai-news"
     },
@@ -2200,14 +2430,14 @@
       "category": "ai-news"
     },
     {
-      "id": "50938633e331",
-      "title": "Stocks fall with energy shares, US Treasury yields dip - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
-      "source": "Treasury",
-      "date": "2026-12-15T23:05:06+00:00",
-      "snippet": "Stocks fall with energy shares, US Treasury yields dip Reuters",
+      "id": "8b6e0135be56",
+      "title": "Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWkpTeFVmWUpwTXo1aUFnNUl6S1B4dDVsazhVeUhJdkFRbnNPMHpEbUpjcGRZRll1RUozLWxxd3otSmQ3SjlMNmFtTk9QR0hvU2htRk85TjJYMk5kS1ViS1ZZeW42MUhkMko5c1dYYW9jbWpCZ0NkMjA2Ui1IN1Joa2dyeGlPWG1tdGtyMXRIWGVRMElISDdYYWRQNzRnWVdwVHFuVUN4dXVjRjlKVGduclMyUVdrbE95YUFTcl9PVHQzcXFiWHlIQl92T0xZcVBkRDVWSU9zV01WSGFfSjNIT0hTRTJDQXdTZEV1bzFlU1RMSXhvOXNZ?oc=5",
+      "source": "Google News",
+      "date": "2026-12-15T23:00:00+00:00",
+      "snippet": "Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions PR Newswire",
       "competitors": [],
-      "category": "regulatory"
+      "category": "ai-news"
     },
     {
       "id": "eb024302247d",
@@ -2238,16 +2468,6 @@
       "snippet": "AI Threats, Small CU Cyber Defenses Draw Senate Scrutiny As Crews Signals More Meaningful Regulatory Relief In 2027 / Fresh Today / CUToday.info CU Today",
       "competitors": [],
       "category": "ai-news"
-    },
-    {
-      "id": "7d64943f5a48",
-      "title": "Credit Union Growth Is Leaving Smaller Institutions Behind - CUTimes",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEFYa0lqcFlPV3l0OVBuMzVZc2F2YkhZS3QxaUlJV0NOMFVxV19zb3BNR080TWYtNGFINnJhTzZlNVBMdjlXbS04ejZoYmhTYTFKeUZzX2M4LXJqSVhrYndvVFUyMnFzcEI3MDE3QkxtaVZwRUpzOFBrTVJ4UkQwWjBBYjh0VG54Uy1PeEFVbVN3enJ1?oc=5",
-      "source": "NCUA",
-      "date": "2026-12-15T19:04:07+00:00",
-      "snippet": "Credit Union Growth Is Leaving Smaller Institutions Behind CUTimes",
-      "competitors": [],
-      "category": "regulatory"
     },
     {
       "id": "8b2eb84c5af1",
@@ -2330,16 +2550,6 @@
       "category": "regulatory"
     },
     {
-      "id": "e2a67a4ed13a",
-      "title": "Boski",
-      "url": "https://www.producthunt.com/products/boski",
-      "source": "Product Hunt — AI",
-      "date": "2026-12-15T14:00:11+00:00",
-      "snippet": "Text a shopper that buys, tracks and handles your returns Discussion | Link",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "428a2b705b4b",
       "title": "Recupra",
       "url": "https://www.producthunt.com/products/recupra",
@@ -2380,6 +2590,16 @@
       "category": "ai-news"
     },
     {
+      "id": "50938633e331",
+      "title": "Stocks fall with energy shares, US Treasury yields dip - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
+      "source": "Treasury",
+      "date": "2026-12-15T08:00:00+00:00",
+      "snippet": "Stocks fall with energy shares, US Treasury yields dip Reuters",
+      "competitors": [],
+      "category": "regulatory"
+    },
+    {
       "id": "b30b182d6cbd",
       "title": "Giving banking a human voice: Unicaja’s move to conversational AI - Deloitte",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRTRXN0duR0dKRjJwQUJDaDA3MHZvUThjdDdhZkFvazNzN19zSTM4VnJDcjlkNm9KMWdaSFYtMFFyMzBibnVsTWs3blYxTmJDVGZEVHkzdE9fdXo1VFJxcnZET3pXRDNHNkJsRF9PZV9ndVBabDQwbUpyNHZjcllxMmN2eHpOWkRXdEJES0MyYzE0MUU?oc=5",
@@ -2396,26 +2616,6 @@
       "source": "Google News",
       "date": "2026-12-14T20:55:48+00:00",
       "snippet": "Nearly All CUs Struggling to Combat AI-Generated Fraud: Survey CUTimes",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "4e79f0dae637",
-      "title": "NYDFS Seeks Input on Consumer-Facing Agentic AI - Cooley Finsights",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbmtjeE1KRlMxa2I4d1RVYmd6YWdrdUpXUDBldjVXYS1TUHh0RndQZ0tadVd2bnB4SXA2VWJLWFM1ZnNmWld2bEJaYlROQzRFenY4WkNnZVNMa2Rrbm1vbm1LMmRTbkNheDRvb1dGNkRneENDUVVVc0M4VGhMTllNMlozaw?oc=5",
-      "source": "Google News",
-      "date": "2026-12-14T17:05:35+00:00",
-      "snippet": "NYDFS Seeks Input on Consumer-Facing Agentic AI Cooley Finsights",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "9eac74959235",
-      "title": "Fish Audio Realtime1-Mini",
-      "url": "https://www.producthunt.com/products/fish-speech",
-      "source": "Product Hunt — AI",
-      "date": "2026-12-14T17:04:11+00:00",
-      "snippet": "Open-weight full-duplex voice agent with 77 ms latency Discussion | Link",
       "competitors": [],
       "category": "ai-news"
     },
@@ -2480,62 +2680,12 @@
       "category": "ai-news"
     },
     {
-      "id": "3359513193d7",
-      "title": "Helmo",
-      "url": "https://www.producthunt.com/products/helmo",
-      "source": "Product Hunt — AI",
-      "date": "2026-12-14T09:28:13+00:00",
-      "snippet": "Your coding agents, in the MacBook notch Discussion | Link",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "4a77ed326768",
       "title": "STACK",
       "url": "https://www.producthunt.com/products/stack-10",
       "source": "Product Hunt — AI",
       "date": "2026-12-14T09:27:49+00:00",
       "snippet": "A email, phone number, cloud computer and wallet for your AI Discussion | Link",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "2bbd79b5e01a",
-      "title": "Deerfield-backed Ascertain lands $24M to scale agentic AI",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work",
-      "source": "Hacker News",
-      "date": "2026-12-14T09:12:08+00:00",
-      "snippet": "",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "f134679f1896",
-      "title": "iFAST Global Bank Advances Conversational Banking with Enhanced AI Stella - The Manila Times",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUVlVczl6U0NoX0VTRTVVNE9HTmZudDAxQ25XRk1RTEp2djVHZmZHZ1VySDN5WGsxTHNqRHVMNmZHMnhNM3FReVh1REEwZFFBYThWaFcwNFJmeHNRVEpubGYta3g0Rkw1NEJaRm5aTGJsNVAwS2paX0dNOWhpWmRySkloUTMwd2RocjJ1dGVmT3BfSS16SjE5dk9SdTQ5UWl3WF85MkRvdm5VZV9VclZ2VDBtMWJtc3ZJTkhBUzRuUU1ROVFQZG5Icnc0a3pCQWo2SXc0SVlQaE5SMUVMQmxtatIB5gFBVV95cUxPMVRCQlpOYVJjV0t6NkR1Y2lja1pZcTNyM2pqdXl5VHN5V2RHdnFFa0lrMWxCbTNJR3N0NWxSX19McnFIeVZnOW95QVdCNVF4d2JOdnhtVzVPRTdaUDdsREx5NFJrT3puTDhHNl83RGdiV2U3c3lsQjlSMUR5RjYxNURVMktpUGFFbVIxY3VjNi02ZVkyYVE1cExwWTdSeENuaVVjX01DcEo0TmRQSjIwSFhfd2FxNlM4Q0pTZExiRWpMUEYtbFBOckhwS2RFMFFNdVRXd29OQjNqQ21WRmpmRHFEMWFOdw?oc=5",
-      "source": "Google News",
-      "date": "2026-12-14T09:03:03+00:00",
-      "snippet": "iFAST Global Bank Advances Conversational Banking with Enhanced AI Stella The Manila Times",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "2c27ca8c028f",
-      "title": "iFAST Global Bank Advances Conversational Banking with Enhanced AI Stella - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWVsSU5zRnBWdzFONG42T080ZmFLamdScWU5UGZ6WjBKZGZnOG56VWhESTZROUFSNWlfbEVHX3pMQ2JpbkRBSlJ4em5nQmVZSEtodU9NaWNaRmJabDFFdEQtSnFmY29wZ19wZk5Kalh4SXFjQ1lLN1RuMGlPQW91VjRZenE3Z21LSnpUM1d4SVQtVlo1SnlheEEwUy01Z2NUMEpsZE5waUg?oc=5",
-      "source": "Google News",
-      "date": "2026-12-14T09:00:00+00:00",
-      "snippet": "iFAST Global Bank Advances Conversational Banking with Enhanced AI Stella Yahoo Finance",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "8d9fc97a7241",
-      "title": "Ask HN: Is medicine next in the chopping block?",
-      "url": "https://news.ycombinator.com/item?id=50886974",
-      "source": "Hacker News",
-      "date": "2026-12-14T08:14:12+00:00",
-      "snippet": "Wondering if going into medicine is a good career choice (asking for a young woman in my family) in the era of AI, and I'm not sure. Even if there is not testing or Lean checking for biology (for now), hallucinations don't matter if everything is in distribution, and real life practice is not a Dr House episode, real…",
       "competitors": [],
       "category": "ai-news"
     },
@@ -2548,6 +2698,16 @@
       "snippet": "Colorado credit union wins federal approval to absorb Montana peer as consolidation spreads The Business Journals",
       "competitors": [],
       "category": "regulatory"
+    },
+    {
+      "id": "2c27ca8c028f",
+      "title": "iFAST Global Bank Advances Conversational Banking with Enhanced AI Stella - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWVsSU5zRnBWdzFONG42T080ZmFLamdScWU5UGZ6WjBKZGZnOG56VWhESTZROUFSNWlfbEVHX3pMQ2JpbkRBSlJ4em5nQmVZSEtodU9NaWNaRmJabDFFdEQtSnFmY29wZ19wZk5Kalh4SXFjQ1lLN1RuMGlPQW91VjRZenE3Z21LSnpUM1d4SVQtVlo1SnlheEEwUy01Z2NUMEpsZE5waUg?oc=5",
+      "source": "Google News",
+      "date": "2026-12-14T08:00:00+00:00",
+      "snippet": "iFAST Global Bank Advances Conversational Banking with Enhanced AI Stella Yahoo Finance",
+      "competitors": [],
+      "category": "ai-news"
     },
     {
       "id": "85747a31fc86",
@@ -2576,16 +2736,6 @@
       "source": "Hacker News",
       "date": "2026-12-13T16:53:52+00:00",
       "snippet": "",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "fcd67c5fee14",
-      "title": "Perch",
-      "url": "https://www.producthunt.com/products/perch-15",
-      "source": "Product Hunt — AI",
-      "date": "2026-12-13T09:17:06+00:00",
-      "snippet": "Your AI coding agents, in the Mac notch Discussion | Link",
       "competitors": [],
       "category": "ai-news"
     },
@@ -2820,16 +2970,6 @@
       "category": "ai-news"
     },
     {
-      "id": "389e511f58a9",
-      "title": "Morgen MCP",
-      "url": "https://www.producthunt.com/products/morgen",
-      "source": "Product Hunt — AI",
-      "date": "2026-12-10T09:50:29+00:00",
-      "snippet": "Plan your day by asking Claude or ChatGPT Discussion | Link",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "84c08586395f",
       "title": "Backbase buys Kasisto, ships AI banking OS across five regions - Dealroom",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeW02R05hNEhUdWd3aHhXdy1qMVdKeXV5c09iLU8zLThrNlhDN1BXRUNTcm9tc2Q2SnQtd3R2RVljaDQxX1JzR3p1UlQ1MlpOcEhqZHlsWU5PQlpfaE5ha3V3UmdQRlhYRzJtczhRYjJwMnFHV1dZOEJSTThYRkVFcHVFNFd4VlZKaGRzLURGTXI0Y2FuekNQcWdoNA?oc=5",
@@ -2866,14 +3006,14 @@
       "category": "competitor"
     },
     {
-      "id": "55f4fb84cab1",
-      "title": "International watchdog warns of major gap in US fight against money laundering - International Consortium of Investigative Journalists - ICIJ",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSERVRTVkMUtYM0tTUklUcl9FcFRmWUc3NHNXU2I5TWtTNUF1OUxiR2pZYzBURl9iNVFWU2ZXLWVSTllEemNJY1pxUHAzMlJVOWNtVWRic2tjc0FtYXNMYkNEU3RnNXBpR0t6SGprbXZMSUw0d0RRMTdkbUdCYWswT290eWxISWxJOFlwZVdwa2xnbFJxdnZocnkwSkNiZ3BtQ1dUc1BPVXZOX2xfRE5reEpFdm1ZVnFtUnhGOG9wVzl6UkU0dlBobw?oc=5",
-      "source": "Treasury",
-      "date": "2026-12-10T08:00:00+00:00",
-      "snippet": "International watchdog warns of major gap in US fight against money laundering International Consortium of Investigative Journalists - ICIJ",
+      "id": "935bf1766507",
+      "title": "Artefakte",
+      "url": "https://www.producthunt.com/products/artefakte",
+      "source": "Product Hunt — AI",
+      "date": "2026-12-10T08:46:55+00:00",
+      "snippet": "Claude artifacts as Home Screen apps on iPhone and Android Discussion | Link",
       "competitors": [],
-      "category": "regulatory"
+      "category": "ai-news"
     },
     {
       "id": "478c31ffd640",
@@ -2894,16 +3034,6 @@
       "source": "Google News",
       "date": "2026-12-10T08:00:00+00:00",
       "snippet": "Clinc - Conversational AI for Banking yespress.io",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "ad80f8adf9e9",
-      "title": "95% of Indian firms plan to spend more on voice AI, but only a third have scaled it: Study - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRmhxT1lPTHlmdGU3RFF1alBZeTJDdXJmNTdrOGVISTUwdzRsVm92RjVxVGtrQnJqU3hRYTVzQ0VTUFVFU0Z1Z1NHNmdzM01xYjh4LUlwb0RuUWFjZDI1SjRKYWNFMWJmXzRkNjJ3NGh4QXg4Z2lFWmlyclFyX1FxbzZabmRERDE5UmcteWY5RG1CdjlRejdhMWFiRFVWYlhtUDBabHpDNkx4MVZFbFdMTm5CSkFZRXVZUVN0MXpNZ19LbmRlWFhBNTNMTll3QWZGazRwZUpJazVoSlJHVWpNY0R6N016ZGZVNHdNc9IB8gFBVV95cUxPMk9leDdPd0JEZjVTUk1qbXFHYTE5MEoxVzVXSXNWcXNlRjFOek9xY0huaGlEZnBDeHFRdDJQcnhnVkRibmFFZS1pQ3p4RFRNSHE4YlBKTks5dFZmV3h4ajVZbFdxZ0pTeG5jcmRpMm0tWlZiX2xmUW4ybWdNT00xVHVlZjdVbzdiQndhOFh0MHFXZGluS1FIZ0FnOWhhN3RMdjlvZmZIODE3ZlRjYkU5cEc0NlppZUUtVFktQTV1TWl0VkhXQ2lkeEZuWkIxRm9UVEdwckNSZER1aFFvTUtCOS0yOC12Y19oQm9ZbDFGMUhJQQ?oc=5",
-      "source": "Google News",
-      "date": "2026-12-10T08:00:00+00:00",
-      "snippet": "95% of Indian firms plan to spend more on voice AI, but only a third have scaled it: Study The Economic Times",
       "competitors": [],
       "category": "ai-news"
     },
@@ -2936,6 +3066,16 @@
       "snippet": "Today, the Consumer Financial Protection Bureau announced the finalization of its rule entitled Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X (Final Rule), delivering regulatory relief both for borrowers struggling to make payments and for mortgage servicers.",
       "competitors": [],
       "category": "regulatory"
+    },
+    {
+      "id": "41bad0cc7f21",
+      "title": "Agentic AI: The need for trusted data - Compliance Week",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMVc5MC04X016VktpZHA0WVpfMkZSVTcteDctTW9kTnBzY3pTT0NTSDNoOTc1R0VhcU9yaUNnTWNpMG1hR29BOHFjUjd4aHY2dTl6YVlTTXlEUHNhSGI2Qk1PTmJKeWJOaFVuRi1id3VzUGZtbFZSZnphbDd1RnExS1gxcjZZUUY4QzJZ?oc=5",
+      "source": "Google News",
+      "date": "2026-12-09T22:16:26+00:00",
+      "snippet": "Agentic AI: The need for trusted data Compliance Week",
+      "competitors": [],
+      "category": "ai-news"
     },
     {
       "id": "1d5b8d216703",
@@ -3038,22 +3178,22 @@
       "category": "ai-news"
     },
     {
+      "id": "544aa3613640",
+      "title": "Reseda Group Backs Opmodi to Bring AI Expertise to Credit Unions - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUnlPRFVKbFRHcmlEbXlTOTdjTUxkRTdvQ2F3bmE4RU1IalAzVDRiMjVnd1JMNGZYdjFuQmtNLU5Mcm9zMUxLbm03YXUzRHNWcy1Rd0xfdXRhemxKZHhvc0Y0S3YxMWhGY1lwWlNpaHJ1OVpYemp4N3ktY0xrOERpVTgxVEZtd2hRbXA4eEpOT0lzbzFzOVAyNDI3ZGwybUxHeGYtWnZKcnQxUWhJZmtxblVDeWxWOGFlVlRQdw?oc=5",
+      "source": "Google News",
+      "date": "2026-12-09T08:00:00+00:00",
+      "snippet": "Reseda Group Backs Opmodi to Bring AI Expertise to Credit Unions PR Newswire",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
       "id": "b2572e71a7f1",
       "title": "Sunshine Act Notice: FDIC Board of Directors Meeting",
       "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/434d605",
       "source": "FDIC",
       "date": "2026-12-08T22:38:55+00:00",
       "snippet": "SUNSHINE ACT MEETING NOTICE The FDIC Board of Directors will meet in an open session: Date and Time: Thursday, December 10, 2026 | 10:00 a.m. ET Place: The Board meeting will be open to public observation by webcast . Members of the media should contact the Office of Communications by Wednesday, December 9, at MediaRe…",
-      "competitors": [],
-      "category": "regulatory"
-    },
-    {
-      "id": "afc43dd2b0f8",
-      "title": "DCUC Asks NCUA To Add A 'No Activity' Option To Stablecoin Reporting - CU Today",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdVVfdmFtMjFqc0ZMSi13TW9tY0JuM3FvN21jYWFmN1F2RXZTZTh1TktIb1BOWmFPQ3hsNEw0d21tVGZQa0J0X05KWlJkQTQ5UzhlNFFkanlZNk5UX2hYOElhU0xOUHB5SHR4RFZONUhZZjAzWFJTWmh1YU8wNDAzYjZ3c09hYzM4WGtHMDA4djk2SWY0dkZVZkRhV2c1UUEwVU1QNl93?oc=5",
-      "source": "NCUA",
-      "date": "2026-12-08T21:56:31+00:00",
-      "snippet": "DCUC Asks NCUA To Add A 'No Activity' Option To Stablecoin Reporting CU Today",
       "competitors": [],
       "category": "regulatory"
     },
@@ -3158,16 +3298,6 @@
       "category": "ai-news"
     },
     {
-      "id": "b6320ae3f70d",
-      "title": "Koji",
-      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
-      "source": "Product Hunt — AI",
-      "date": "2026-12-08T07:37:47+00:00",
-      "snippet": "Talk to 100 customers this week without booking one call Discussion | Link",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "08364669f984",
       "title": "Show HN: Mouthfle – Guess the spelling of AI-pronounced nonsense words",
       "url": "https://mouthfle.hahamoment.dev/",
@@ -3178,52 +3308,12 @@
       "category": "ai-news"
     },
     {
-      "id": "7fbe6a5cbabb",
-      "title": "Wazza OS – Talk to your agents. Watch them work in real apps (Linux)",
-      "url": "https://news.ycombinator.com/item?id=50801102",
-      "source": "Hacker News",
-      "date": "2026-12-07T21:47:51+00:00",
-      "snippet": "Wazza OS is a Linux app that gives AI agents a computer of their own: a virtual machine with real apps in it. Excel and Google Sheets, Gmail and Teams, VSCodium, Blender, and any Linux app that runs on Ubuntu. • Parallel work: each agent in an app has its own tab, window, mouse and keyboard. • Your agents: Claude Code…",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "9ff42a7253ad",
-      "title": "Helix GTM",
-      "url": "https://www.producthunt.com/products/helix-gtm",
-      "source": "Product Hunt — AI",
-      "date": "2026-12-07T16:16:25+00:00",
-      "snippet": "Each GTM task as an AI tool Discussion | Link",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "c6114be41ddc",
-      "title": "ZizkaDB",
-      "url": "https://www.producthunt.com/products/zizka-ai",
-      "source": "Product Hunt — AI",
-      "date": "2026-12-07T14:09:32+00:00",
-      "snippet": "Open-source compliance database for AI agents Discussion | Link",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "849abd90e07a",
       "title": "All the Banks and Credit Unions That Failed in 2026 | Banking Advice | U.S. News - U.S. News & World Report",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUkFvcWtUYk9JS1dNMnBqUEd0a3VjcUxrQ0hQWG5RTm00NXA5UFg3Sm45azBWZm9fRllQU0lRTUxzNDJaajlKOFZISURGaHR0bXphZzJUTjNqdXZYQkYydkhualEwSUw0T1lOTHRHaFQ2cTRrRl9CcDRGZFBrZUpTcU5sUGxZN1lvWGQ3YnFrMGl0aVU?oc=5",
       "source": "NCUA",
       "date": "2026-12-07T08:00:00+00:00",
       "snippet": "All the Banks and Credit Unions That Failed in 2026 | Banking Advice | U.S. News U.S. News & World Report",
-      "competitors": [],
-      "category": "regulatory"
-    },
-    {
-      "id": "cb341b0b8357",
-      "title": "Former Mount Vernon Police Officer Pleads Guilty To Treasury Check Scheme Involving Theft Of Government Funds - Department of Justice (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObTh1RFdmUG1nT3JQYUlNbzFtMHk5RDYwVFZlX2l0TGJET05acE9JZWstLVcwRGdwR1JQNTNCYy1JVVRYQVFLajNYSkR1TE4xd2tTdjlwNHBzaG5ZWnNvRGQyZ1FkVFM3U1BYVFZlOTIza1FFTVdZcnUzUFV4WjhpekRHOHdDd2hLUTVvLU5ZRWdmVk85UmFWdEpwczktbHpUeXAzbkl5SjI3Mk9EX0Jxb0F0NmJpQUlFNjdfVU1mM2Q?oc=5",
-      "source": "Treasury",
-      "date": "2026-12-07T08:00:00+00:00",
-      "snippet": "Former Mount Vernon Police Officer Pleads Guilty To Treasury Check Scheme Involving Theft Of Government Funds Department of Justice (.gov)",
       "competitors": [],
       "category": "regulatory"
     },
@@ -3298,26 +3388,6 @@
       "source": "Google News",
       "date": "2026-12-07T08:00:00+00:00",
       "snippet": "Freedom First Credit Union Selects Scienaptic AI to Expand Access to Credit for Underserved Members Business Wire",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "a9e5907df002",
-      "title": "OpenOffice's Volunteers Walked Out When Oracle Took over (AI Voice)",
-      "url": "https://www.youtube.com/watch?v=fD9qUS_RydY",
-      "source": "Hacker News",
-      "date": "2026-12-06T15:23:20+00:00",
-      "snippet": "",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "c2f3825d29d3",
-      "title": "Show HN: Keyvo – Native Voice Keyboard for Mac, Windows, iOS, and Android",
-      "url": "https://keyvo.needslab.ai/en/",
-      "source": "Hacker News",
-      "date": "2026-12-05T18:23:48+00:00",
-      "snippet": "",
       "competitors": [],
       "category": "ai-news"
     },
@@ -3402,16 +3472,6 @@
       "category": "ai-news"
     },
     {
-      "id": "0323e6819096",
-      "title": "How should banks measure the returns on agentic AI investment? - The Asian Banker",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDMwdmRORE1EazVxd0tCb3lPUTBfSkV2bXcwN0JQcmV0ZVpObHN4dkUzc2VDUW5WQkxlZW9QbTZqbW93YTk3Vkc4TnNhN0I5U3ljcE0wZUdobmFsSkx5NW95cjVzMVZfVEZnZlBMUDBGXzBKWEtIMXVKcGs3ajg2MGs0ZlFFN1QyWkQ2cDZTT08yS2oxMkt5Y2NUNGNwbnZQSFBLeUp1V1QxOGlMT3lGU1RnWQ?oc=5",
-      "source": "Google News",
-      "date": "2026-12-04T08:00:00+00:00",
-      "snippet": "How should banks measure the returns on agentic AI investment? The Asian Banker",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "bd30ab6c3d41",
       "title": "CU Members Are Embracing AI—But Increasingly Don't Trust It With Their Money - CU Today",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDRlbFJiVzZYZlYzRzZyZmxvT0tnUG9VMm1Dd0g0WjRyOGNVdXhjSEJ1WFVRdk9YS2otbnRMcGNWTUxBYkxPaDVMaXdHZlQzdWtGVGJpUl9JeDRRdGduRGRNOVptem1HUTlfT29kX3NGWURETWxRMEhZNGF3UXdsVlBJUU1FVEw3Y3loVXprWHQzMExORGNoeWNOSjV6ZnRZVy1XaXJPb2lPRzlLTDYyUFZDOA?oc=5",
@@ -3442,16 +3502,6 @@
       "category": "ai-news"
     },
     {
-      "id": "d2b38d1010e0",
-      "title": "Banks could foot the bill for agentic AI fraud, warns UK Finance - TheBanker.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iY0UtelRsTXkzOU5EbDdLblAwLUtzSEtDTE95ejBmTTQtbXJodTE2d3JMTG9wcE5ob3MxZXAxRVBEeXpTNHpxSzg3QVprNldVVzZ1WER4eXZHRVNfMjA5dGNWQkNGNUlFUVZiblNlandEZGhoREptV0h3?oc=5",
-      "source": "Google News",
-      "date": "2026-12-03T10:47:25+00:00",
-      "snippet": "Banks could foot the bill for agentic AI fraud, warns UK Finance TheBanker.com",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "64619537bd25",
       "title": "Standard Bank deploys conversational AI - ITWeb Africa",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX0hTSGQyQU93Tm1GcUREOFI4SEhQLXBOZzVacmVUWWhjWURhRVR5RXZIeHlVX1YxZ29kczJabDJFVmxjb3NqZUFGU0plaVJCQkNQa1cyWEthRTVIU0FpR3RXU2ZiLW9fNmxYZXdXV1F3X29RYVg5ZERiMmVteTdJd3JqeWhldGNYLTluQzBB?oc=5",
@@ -3468,6 +3518,16 @@
       "source": "Google News",
       "date": "2026-12-03T08:00:00+00:00",
       "snippet": "BankThink As agentic AI meets open banking, a strong Section 1033 rule is needed American Banker",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "d2b38d1010e0",
+      "title": "Banks could foot the bill for agentic AI fraud, warns UK Finance - TheBanker.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iY0UtelRsTXkzOU5EbDdLblAwLUtzSEtDTE95ejBmTTQtbXJodTE2d3JMTG9wcE5ob3MxZXAxRVBEeXpTNHpxSzg3QVprNldVVzZ1WER4eXZHRVNfMjA5dGNWQkNGNUlFUVZiblNlandEZGhoREptV0h3?oc=5",
+      "source": "Google News",
+      "date": "2026-12-03T08:00:00+00:00",
+      "snippet": "Banks could foot the bill for agentic AI fraud, warns UK Finance TheBanker.com",
       "competitors": [],
       "category": "ai-news"
     },
@@ -3512,6 +3572,16 @@
         "Omilia"
       ],
       "category": "competitor"
+    },
+    {
+      "id": "78f8eab2554f",
+      "title": "AmeriCU Turns to AI to Understand the Person Behind the Click - CUTimes",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMG9SZ2RtYUlLWHJXTFl6ZTNjRk85THh1QVNvRnl5dGthcjE0OUYxa3lydDVUV014ODlyX3kyZWZleWNLUmJZWUJVLUJ0bENvRFNHamhnenRiWWcwZ09DTTMtVXNMampySTNOM0dTVThkVWw3X1Y3eG1Wal95ZU8wQ25WY0pHLXdKMXhKTFBhZmt1M2JGV0FzMQ?oc=5",
+      "source": "Google News",
+      "date": "2026-12-02T12:02:57+00:00",
+      "snippet": "AmeriCU Turns to AI to Understand the Person Behind the Click CUTimes",
+      "competitors": [],
+      "category": "ai-news"
     },
     {
       "id": "57ea672ce5b5",
@@ -3594,6 +3664,16 @@
       "category": "regulatory"
     },
     {
+      "id": "23c1d8768186",
+      "title": "Advia Credit Union Slashes Call Abandonment by 74% with Five9 AI Transformation - FF News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQjlsMlVzVE80amRzNDc1Tk5vT0xBZmYwQ09FMWVkejl5U1dTUEdQeGFEenZqUnV0QVhVVEFNZUV4Qmc4VXN3X3JhSUZTc24xOEY2aXhLbWxBUnQ3YmU3bDNRZWJUc1JzcGN2b0tsZzdMdFZSMzB0UlM0SkpoWHh0ZHNsNG80bmlubUtnSWtLX1lDbEhvQ2VXWXg3d1BsSkE1RUdUM3ZiWjBqQmZ0cUtJeHZQSQ?oc=5",
+      "source": "Google News",
+      "date": "2026-12-01T21:44:37+00:00",
+      "snippet": "Advia Credit Union Slashes Call Abandonment by 74% with Five9 AI Transformation FF News",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
       "id": "f71e23484c2d",
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
@@ -3660,6 +3740,26 @@
       "source": "Google News",
       "date": "2026-12-01T08:00:00+00:00",
       "snippet": "AmeriCU Credit Union Taps Finalytics.ai to Launch Real-Time Digital Personalization FF News",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "12618119e481",
+      "title": "AmeriCU Credit Union Partners with Finalytics.ai to Personalize the Digital Member Experience Visit in Real Time - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUm9Nd0VEMHBxMDlYM1hQSWNjaEdaOTlOb0JrUjJPVHptX2ltMHlUUzRnLUk0SmZGS2J0MG9zVF9fTjhPbkp0WXlRZnA3QjFEZzlkRWxZc3c3UXRZS3RmSm5pcGdoaE9XTlB0WmMtbmxZZ0pfNnc0REhlOU4yZDRIcTBBYURPdFZEcDZOWGlWdl9yWmNUNV9XaVhjeElBSWd4SUFtUjFxWU0ydmdOVF9RT2Z2VE16bDRrMkE3NGk2TUgxUzdMNDF1czVNd2E0N0dEeXhkckotaGtuWUpkRDU3SG9JVXBvMk9TRE1GQlFrRGtTbHQycW15ajF3dEpHZw?oc=5",
+      "source": "Google News",
+      "date": "2026-12-01T08:00:00+00:00",
+      "snippet": "AmeriCU Credit Union Partners with Finalytics.ai to Personalize the Digital Member Experience Visit in Real Time Business Wire",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
+      "id": "dfd8d06ad42f",
+      "title": "Financial regulators defend cyber practices as AI attacks escalate - FedScoop",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQlJBSERHdGFsZXlfb2E2VGJZbmpET040YUxQOS1VSVY3STlTTFpZcGlpajh2WW95aGVSUGpRck5UdkxDWEdIY21sSzlJMUUtUDNpeGphX25NM2szN3VISWRTWGItVU5BS0xLWWxIaHVKamFWWVRKVEk3MmRVUHIzUQ?oc=5",
+      "source": "Google News",
+      "date": "2026-12-01T08:00:00+00:00",
+      "snippet": "Financial regulators defend cyber practices as AI attacks escalate FedScoop",
       "competitors": [],
       "category": "ai-news"
     },
@@ -3758,16 +3858,6 @@
       "category": "regulatory"
     },
     {
-      "id": "1fba56427e0b",
-      "title": "NCUA Finalizes Rule Streamlining Supervisory Committee Audit and Verification Requirements - CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMzRVTXlDY3U1WHkzLW1YUEoxVlUtd0E5THhPNjhyMkUxQ0pocU9uQm9idE9kazIzRUtyU0o4WnB3WElCUWYtd0xJWm11dVZrNTBpbVQxTEVndDgzbUJMT2szSkdHUUs5eTQ2LXNpTFVRUzdCaVJEMEZIcG5XeHlmYmZRcUtvUzhQYTV6Rkt5YlZ5Um9xMmwtN2xOTWlvWExpcTNCWVF2bW9Xa3dEdkE?oc=5",
-      "source": "NCUA",
-      "date": "2026-11-29T08:00:00+00:00",
-      "snippet": "NCUA Finalizes Rule Streamlining Supervisory Committee Audit and Verification Requirements CASRAI",
-      "competitors": [],
-      "category": "regulatory"
-    },
-    {
       "id": "66e837586db2",
       "title": "[Global Finance Awards] Kakao Bank drives growth with AI innovation, global expansion - The Korea Herald",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tZGRzSmdrb2ZucEM4ZFRvczR6OGZjZnM1aWRzanNwdHlzX2tVbGFta01iNlBQZDFVRjVDM3FTSGlqcmhqV0hlaVFZNzNocVZWZkpneFhxQQ?oc=5",
@@ -3860,26 +3950,6 @@
       "category": "ai-news"
     },
     {
-      "id": "dfdff6e9085e",
-      "title": "Lloyds Says App and Online Banking Outage Is Resolved - CX Today",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMjFPTHJObjFZcmpfem1PamU4Vk5iUmNMM1J6ZFdLcUZXTlprUXhrSjVlTjVBWGI0UlozMjJiUm9PQnJUVTRMM0pWMDVKc0RobGF6QWVVeUZZVjFVWGJ3NGo0WUtsYW9JdV84aE9WSWdYOTV6bUozOE5hLTV2SDhjZER0a0Q0NWNpNGc?oc=5",
-      "source": "Google News",
-      "date": "2026-11-27T08:00:00+00:00",
-      "snippet": "Lloyds Says App and Online Banking Outage Is Resolved CX Today",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "eab740fc1bf0",
-      "title": "Can Temenos help banks deploy agentic AI and modernise core systems without increasing operational risk? - The Asian Banker",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMmtvT01xbGpLd283ZVpHNWNSeFRMV19DT1JmLThKVGZWQlJOanRxTUdjVkpwTWpIekdBbmlrWlhXTXE1QkYzYXFrMGdJUWM0QUpkTmpSQm1tTUIzVUlMSjZIMTIwMnBBUm5tZ0tiamlKQ0lOem9yMzcySVJRY1dVVTZtdFJHUGE5V1Z2enZUTHd0ZFVwSE5VcWJrLWdRUGxsNjVPaElwZHI4dklVMjAyZ0VZN2NYY3VRUVN3M1NjLUlmWi0tVXFua0UwNlB5REIzaW9NZ2JzMTE0djdSQVZhdVVEVFl1d0dmRkhV?oc=5",
-      "source": "Google News",
-      "date": "2026-11-27T08:00:00+00:00",
-      "snippet": "Can Temenos help banks deploy agentic AI and modernise core systems without increasing operational risk? The Asian Banker",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "5fc1f913f224",
       "title": "Ask HN: What's the next big sci-fi thing to become real?",
       "url": "https://news.ycombinator.com/item?id=50655719",
@@ -3888,6 +3958,16 @@
       "snippet": "In these troubled times it's easy to descent into anxiety and pessimism. But let's remind ourselves how amazing it is to be alive to witness those historical moments, good and bad. After the recent acceleration of progress of knowledge all around, it's amazing to enumerate all the things that I, as a kid, though would…",
       "competitors": [],
       "category": "ai-news"
+    },
+    {
+      "id": "c06312b816f4",
+      "title": "FinCEN hack: ‘unauthorized access to a limited subset of its systems’ - The Next Web",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVFMMzZzMkUxT2ZST0FpN0FiNU8yWUg4RWx5emo1TlNDRkptYUYwaHhyZWMwRVpuZk4xZlRNbmF5Yk5IVkZjMXQ5bFBxRkdLbUtvYXk1djBmcWZmUzBFRllWakJ6T2F3cmZvSWwxY1RPRkxrNll5Tm1iMUlRbmZ6akM0aDRlVjhV?oc=5",
+      "source": "Treasury",
+      "date": "2026-11-26T08:00:00+00:00",
+      "snippet": "FinCEN hack: ‘unauthorized access to a limited subset of its systems’ The Next Web",
+      "competitors": [],
+      "category": "regulatory"
     },
     {
       "id": "d45bb26f92da",
@@ -3940,32 +4020,22 @@
       "category": "regulatory"
     },
     {
+      "id": "6cffcc573b75",
+      "title": "US Treasury financial crime watchdog hit by suspected cyber attack - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFdKc0pkcEhjU0FEczJHbElUTzRrVzdkbkpBTktmcXQyaUJqVV9GUlpBNlZnMWt3cl9OQTA3Rkk2LU5lR2k5Q1NpRGxjY2hxNXFxZldveDZ5aGRvRlQzMnRCSDJHX0xCM2pvcVdmRGJoX2I4Y3FsQTZBVWVmTFlrR2NpVzg?oc=5",
+      "source": "Treasury",
+      "date": "2026-11-25T08:00:00+00:00",
+      "snippet": "US Treasury financial crime watchdog hit by suspected cyber attack Financial Times",
+      "competitors": [],
+      "category": "regulatory"
+    },
+    {
       "id": "8b3c6df9060c",
       "title": "Treasuries Rise Across Curve as AI Concerns Dent Risk Sentiment - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkMzT2xsNjR4clFHdHM1eG5kb3RVYWhhc0lsRldaNjJIaW1Ba2lOUXF1S2hMRUlSRWFLc25TSXoxc3RVbW15YWxQRTdvalNXWEl6bkdqMUlvN01FVFZvYXFCTDZyWklYaDBKY3dVUXhDOS1Hdi0wdFExbVRYRmd4RmlZNWJHZ0ZPcmJxWURsRWwzdWNqUDVoTkZpZUs2UGtpQjBFY2tXb1FiemNKMHFnSFpPRkw?oc=5",
       "source": "Treasury",
       "date": "2026-11-25T08:00:00+00:00",
       "snippet": "Treasuries Rise Across Curve as AI Concerns Dent Risk Sentiment Bloomberg.com",
-      "competitors": [],
-      "category": "regulatory"
-    },
-    {
-      "id": "c2849c1acf90",
-      "title": "Treasury probes ‘cybersecurity incident,’ unauthorized access to financial crimes bureau - Baltimore Sun",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX2JsUkQ4bGZTQU9BNHBndDF6UlFobnBIdDRFTFMwekRCZ1dINDJNQi1EemMxdTJvV09sUHpKTUdzaFhzSVltOWJqaHV6bHAtVEMwbVU2dnBjQjlwYjBqZmlkZkdveDlndWgtX3lkMW9sMzAwRTFhS1FSelB4elhCM0p5QUZGaFlwRnNGLUtXVi1ObmRYemhoLUtDM1B1ejBTRVQ0ZXdxenhfOXA1MEFNX1doT0hjbldISm9FaTdRUHU0SWQ1?oc=5",
-      "source": "Treasury",
-      "date": "2026-11-25T08:00:00+00:00",
-      "snippet": "Treasury probes ‘cybersecurity incident,’ unauthorized access to financial crimes bureau Baltimore Sun",
-      "competitors": [],
-      "category": "regulatory"
-    },
-    {
-      "id": "7ad4e4632ae6",
-      "title": "US Treasury financial crimes unit becomes latest fed breach victim - The Register",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON0JodkR6eWN2VVNaVWFKRWk2MjlWNGV1RXotZ1BHMXM5RzkwVDlZSE44bmM4VDQ5SEU0eHVlei1qbDRKUUI5ZHhlekp0TERscXBRc3JpOTMza2xMZ1ptRmNtaUJBNTdmWTYwTEYybEs1OUtBZGxCMUR3VTBQQmYxckhSaVhHM1pRMHVRUEZkSUtRTXY4dF9BekVWTEdKeHY0R3FPdEZrNTlvZThKQkNyZEpOTi1VeU1vY1BhaXhhQQ?oc=5",
-      "source": "Treasury",
-      "date": "2026-11-25T08:00:00+00:00",
-      "snippet": "US Treasury financial crimes unit becomes latest fed breach victim The Register",
       "competitors": [],
       "category": "regulatory"
     },
@@ -4040,16 +4110,6 @@
       "category": "regulatory"
     },
     {
-      "id": "9e3132b0a7c5",
-      "title": "NCUA Continues To Chip Away At Regulatory Burden With Three Final Rules - CU Today",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHVVMzZPaG1hUlRSMzNNWW1ySjltY3Z2d3kxYTlwZGlxRVlSQTM4VHVCY19mMm9DVnZ6T0U5TjR3dEEwNVNDRVRGT1ZNX3dzOGNFNjk0NE04Z2QzRjh3QzVzdk92VHQ1M1g5c01FXzV5YmE2eWNqZmJwTnVmS2R1c2VReGZsU0wxLWZIdXlvSkFzbFNLRUNsWHluOThXZGZ2T3ZMYm96SkpNbEls?oc=5",
-      "source": "NCUA",
-      "date": "2026-11-24T14:35:34+00:00",
-      "snippet": "NCUA Continues To Chip Away At Regulatory Burden With Three Final Rules CU Today",
-      "competitors": [],
-      "category": "regulatory"
-    },
-    {
       "id": "0e6d1e132a02",
       "title": "Press Release: FDIC and CSBS Announce Support for Third-Party Assessments and Standards Council",
       "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/433d588",
@@ -4066,16 +4126,6 @@
       "source": "NCUA",
       "date": "2026-11-24T08:00:00+00:00",
       "snippet": "NCUA Relaxes Corporate Credit Union Oversight Rules Despite Warnings From Financial Crisis CUTimes",
-      "competitors": [],
-      "category": "regulatory"
-    },
-    {
-      "id": "85d00d959f94",
-      "title": "US Treasury's COINS Act Proposal Would Broaden AI Investment Prohibitions And Expand Biotechnology And Quantum Restrictions - Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNX0lRbVlvdnhWNjU0YnE2NzBxalBBaUhzNXFYUTFETE9VdjYxZ3FYYzF4VGRURnZyaXhmbmprQzNyYmZscGZQbzdnMXhHTzFwaUFNN3EwNHoyYmFLVjl3QXBzWjJ3UFJ5cEFSall3bkdRVWU2WHhNLWNmbkdrUC1iWkNOQ2NPaXQ3X1lLMDE4UnJvZzF4OWdLT2JLMWNpdXBmM2ZOb1MxQXJSdEQ4Q2ZpMGppSnA4emQ3U0g5X09HU0tBclV3QldWQVVNeGUyX0RTLURBa2htdERhTjdXY0ZaZlNreWhuSUlJWDUycmZYWmx5UUxOOEFnSmFzT3FLbnFDelFEdlFKa1E3bjBZNklpUElna1gwMUR3ZzhSZVNXM2RWRE5fVWc?oc=5",
-      "source": "Treasury",
-      "date": "2026-11-24T08:00:00+00:00",
-      "snippet": "US Treasury's COINS Act Proposal Would Broaden AI Investment Prohibitions And Expand Biotechnology And Quantum Restrictions Legal 500",
       "competitors": [],
       "category": "regulatory"
     },
@@ -4418,6 +4468,16 @@
       "category": "ai-news"
     },
     {
+      "id": "5a447e834dec",
+      "title": "Savana Launches Acta, a New Class of Operational AI That Carries Out Banking Work End to End - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORjhzVzJYeENodmZaVzZXeTdES3p1NUxnbVp1UTVMQy02VGo0VHJTWUZXaTZnWDI3VWo5MjRfTldZMm1Cb2NXV1JGUGZvbzBmUnkzLXVqaVp3Vms5VVA4dTdjeGs0eTJCOXJsajJQVlNHUklLUWhFNmtNXzBFdFJzWFZMUlpDaGsyTnVsYW1UUEZHTmdoQlFwY3BaU2lxZmNlVFMxYXlXSEVackJTVnFqZVM1LWFkVUE2VkRTOW9oRXVmcG5rZ3JZbTFITlphQmJPTS1kRWpIUndQTlRtYk85b2ln?oc=5",
+      "source": "Google News",
+      "date": "2026-11-17T08:00:00+00:00",
+      "snippet": "Savana Launches Acta, a New Class of Operational AI That Carries Out Banking Work End to End Business Wire",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
       "id": "0e283cb9013c",
       "title": "Fintech pioneer Anne Boden back with agentic AI-focused bank - Computer Weekly",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRUdTeUhnOGNyV0JpY2JLTjQ2Qi1DdXJHMkY0bEN0dWxRZHVwUGpUbEdrNTY3Yk0zb2U1OEZENmQ2eUpCWjJTZU5mVzNJbVJ1c0lSYzBSYThNZ2hCWGNvLTk0cUt6UFZwTWp1RWZUTlBJRzB3YlNmTEk0R0RJZTI5WHNSQ2dTZ0o3bVAtZEhQb3N4RVZKZi1EOEpuNU1YNFJodHg4ZnBYV0ZVdw?oc=5",
@@ -4518,30 +4578,6 @@
       "snippet": "Agencies extend comment period for proposed third-party risk management guidance",
       "competitors": [],
       "category": "regulatory"
-    },
-    {
-      "id": "1eff92de1b4b",
-      "title": "Eltropy Launches Branded Calling to Combat Impersonation Scams for Credit Unions - FF News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORWhUcnRETUd6b0pYMWtFTUEwTlM4cmZGR2xacXY2aVNpamZ5LVlCQlNUaVVvZDF5YnQzZzRsSGdFYWF3SHRaLVRjWnkwUGF6elBqM1k4SllpazZuTm12d043cU44S192Vmx0V2xfR1R0eFFTdUhLWl85OGNNempqR1I4R2RDMUwwd1p5SG1iVHVfcTFpakw1SE1jVXpXV2x4S1dicXNSaU53MTh4d21BTFNnNA?oc=5",
-      "source": "Google News",
-      "date": "2026-11-13T08:00:00+00:00",
-      "snippet": "Eltropy Launches Branded Calling to Combat Impersonation Scams for Credit Unions FF News",
-      "competitors": [
-        "Eltropy"
-      ],
-      "category": "competitor"
-    },
-    {
-      "id": "fbe770ed82ce",
-      "title": "Eltropy Launches Branded Calling So Credit Unions and Community Banks Can Show Their Name on Consumer Phones - citybiz",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTFZlWGoyX3pSWGNMdkFPVDBHWkRod3g2enVmUjc2RzBDR3VMY1FEVTNFeldHaG5meDEtcV9mVWNIeldTQXY5QThyaldTUEVfU1VPY3RMM255VWthQWJXSzFmZjBOM0VtNlBVajBEX3Zham12ekw4dWNJdU1qZEtrbmhpWWo0ZHRyaWx1UUZsUTJ0TjNwMmNUOUJKdXJ2cU44M2NFYmdFcG1Tb3RMWlRNNWNGbnpFUkpzdWJrVVB1WVUtX2NhYXlza3ktU3AyWHV1MjBEQ3FsV2c1UmZZOFZlSA?oc=5",
-      "source": "Google News",
-      "date": "2026-11-13T08:00:00+00:00",
-      "snippet": "Eltropy Launches Branded Calling So Credit Unions and Community Banks Can Show Their Name on Consumer Phones citybiz",
-      "competitors": [
-        "Eltropy"
-      ],
-      "category": "competitor"
     },
     {
       "id": "674129d00bf0",
@@ -4658,6 +4694,16 @@
       "category": "ai-news"
     },
     {
+      "id": "e5441195377e",
+      "title": "Two brothers, one bet on voice AI and India's next billion users - ET Entrepreneur",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkF4UmtSR3FvZFlvWXJEb1M2dndJQXZrMUp4aE9OZTFDOWc0Si1XMW55dWtMWXZCTEtWc3ktVkRGWm9yMk9xYlAtWkw3dkYzWjV0aFhXWjk1MW1TUEdjNTM2TlE2TDhjQ2owMVJDVy1vU1dCSFgzbzlPaEFkdWhyRHQ5c19mVjFva1pMcU9fUG92OUJiN3B6aXF5ZVg4LXYwcFZYOG01b3Zoc0NmVzBBRDBwLUU4QkstcDN0UzFsMGo1RkdIRUg2Z0hjYnZFZnUxUkHSAdcBQVVfeXFMUHJLcl81Z2s0NWtWUUhiSElaazVpRExKdm5JVVU1dUNNN04zU29VRXg4MFRUdGxYYlZnTDR6cGRxTDdQU2lGeWNWeXZZRi1VZ3RkSTU0QUVLVk1oNFppTm1UbVlseHhPa1F5Zzl3Qkl3ck55WXpNWVRITEpUQUJNMUJfNkZ3NWdncW5DNDM3bzd0M04xV2RXRDlqZzBfNnpWVE9VTHBfUVNEWXFaTlRVNldDRTJtejhFX2JZME02dWdscDBWRlByYU9ndS1KV01na0s5OURYcnM?oc=5",
+      "source": "Google News",
+      "date": "2026-11-12T08:00:00+00:00",
+      "snippet": "Two brothers, one bet on voice AI and India's next billion users ET Entrepreneur",
+      "competitors": [],
+      "category": "ai-news"
+    },
+    {
       "id": "107100c22d70",
       "title": "Ask HN: Anybody using their own AI harness as well?",
       "url": "https://news.ycombinator.com/item?id=50453453",
@@ -4674,16 +4720,6 @@
       "source": "Google News",
       "date": "2026-11-11T08:00:00+00:00",
       "snippet": "Oracle Launches AI Analytics for Treasury and Banking Teams FinTech Magazine",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "e5441195377e",
-      "title": "Two brothers, one bet on voice AI and India's next billion users - ET Entrepreneur",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkF4UmtSR3FvZFlvWXJEb1M2dndJQXZrMUp4aE9OZTFDOWc0Si1XMW55dWtMWXZCTEtWc3ktVkRGWm9yMk9xYlAtWkw3dkYzWjV0aFhXWjk1MW1TUEdjNTM2TlE2TDhjQ2owMVJDVy1vU1dCSFgzbzlPaEFkdWhyRHQ5c19mVjFva1pMcU9fUG92OUJiN3B6aXF5ZVg4LXYwcFZYOG01b3Zoc0NmVzBBRDBwLUU4QkstcDN0UzFsMGo1RkdIRUg2Z0hjYnZFZnUxUkHSAdcBQVVfeXFMUHJLcl81Z2s0NWtWUUhiSElaazVpRExKdm5JVVU1dUNNN04zU29VRXg4MFRUdGxYYlZnTDR6cGRxTDdQU2lGeWNWeXZZRi1VZ3RkSTU0QUVLVk1oNFppTm1UbVlseHhPa1F5Zzl3Qkl3ck55WXpNWVRITEpUQUJNMUJfNkZ3NWdncW5DNDM3bzd0M04xV2RXRDlqZzBfNnpWVE9VTHBfUVNEWXFaTlRVNldDRTJtejhFX2JZME02dWdscDBWRlByYU9ndS1KV01na0s5OURYcnM?oc=5",
-      "source": "Google News",
-      "date": "2026-11-11T08:00:00+00:00",
-      "snippet": "Two brothers, one bet on voice AI and India's next billion users ET Entrepreneur",
       "competitors": [],
       "category": "ai-news"
     },
@@ -4718,42 +4754,12 @@
       "category": "ai-news"
     },
     {
-      "id": "804defcfff8c",
-      "title": "Deutsche Bank and Ant set out roadmap for integrating agentic AI into wholesale banking - Finextra Research",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVlRmVVE5ZUN5bWlWa2VPOVJJb0Q5aTFnUTBfaXE0U1RZdTY5RXAxZndqamxQS0dOcHVlNU9qdHExUmNUZS1XeFd6VV9jdkxqTTllaXZHWjNmUGZtdTl0dHlnWjFEMEdtdmhYMTZsZnI4Z3EwMFF3WndiNHdVVlZRLUhjSl84WGNYNEJyOUZZQ0swMVozZnRVNXBHRnl6NFRNN2otaGVKcVprTkQzX056UWZiRk1BU1ViX084d2ZKSnQwYll5RTRaazR3?oc=5",
-      "source": "Google News",
-      "date": "2026-11-11T08:00:00+00:00",
-      "snippet": "Deutsche Bank and Ant set out roadmap for integrating agentic AI into wholesale banking Finextra Research",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "b3da2dbade3a",
-      "title": "What Happens When AI Starts Spending Your Members’ Money? Credit Unions May Not Like The Answer - CU Today",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYldKTkE1YzlYY3lmR3g3WTR5WWJmTjh1cVI1UmlJOXFfdURlbEplNDVoanpzeVdudUNtYnl2V2FOLVIycUdxSEhCTWFEcm1uX1dZYy1ySmVxS2h5Z3lCNEFSTGxyU21tTUt2cjJxcW03Q2pnSGFwTFFVcU1SdTMtMXNXQ1djVzRMdXNSbURFM25OQjNIVjl2blBtdExIdlpvaDZicDJsR2RzanZRaldjUVdYNlpkbnY2VVNSQXc1dnl6aFl2SFlRYUhB?oc=5",
-      "source": "Google News",
-      "date": "2026-11-11T08:00:00+00:00",
-      "snippet": "What Happens When AI Starts Spending Your Members’ Money? Credit Unions May Not Like The Answer CU Today",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "a535c595c502",
       "title": "Building the Foundations for AI-Ready, Future-Proof Payments",
       "url": "https://www.finextra.com/videoarticle/3644/building-the-foundations-for-ai-ready-future-proof-payments",
       "source": "Finextra",
       "date": "2026-11-10T11:00:00+00:00",
       "snippet": "At Sibos 2026, ACI Worldwide’s Rachel Hunt reveals how banks can simplify payment modernisation and build a solid data foundation for AI.",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
-      "id": "d31e5c89a67f",
-      "title": "The Emerging Agentic Playbook for Community Banks and Credit Unions - The Financial Brand",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOE0zalAzRGU2ZWJ4VzVyQkdtSTRoMENQODJCOHNTWXd0SEIzVHZvTEU1d3lESlVmdGd5Qm9YcjF2MENLS0Jfd1FZMFdSNU9vOEI3eFRiWFR1V05kaE1oWVNzMFJFMUI2NG5JWEJ4dkNkSDJBMC1Kc2N0WkxjZ3JrRmtWSUk0NlBnOVZSMU5uRnlCbm9ybnBzbXRKdFpnZXdIaVpHNTFvbmdMS2VocTN6dkY5cWJrZEVodzdqd242QzVBaHJhblkwcFF3cjFpZTNrZ1haZ0w0RVZCNHJOR191bHlMa2hCMFVrei0xYjl6R1MyZEk?oc=5",
-      "source": "Google News",
-      "date": "2026-11-10T08:00:00+00:00",
-      "snippet": "The Emerging Agentic Playbook for Community Banks and Credit Unions The Financial Brand",
       "competitors": [],
       "category": "ai-news"
     },
@@ -4822,16 +4828,6 @@
       "category": "ai-news"
     },
     {
-      "id": "ce99f82ba338",
-      "title": "Codetik",
-      "url": "https://www.producthunt.com/products/codetik",
-      "source": "Product Hunt — AI",
-      "date": "2026-11-06T16:50:11+00:00",
-      "snippet": "Small apps for big ideas Discussion | Link",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "31949335410f",
       "title": "Binance: What the Largest Ever Crypto Hack Means for Cyber Resilience",
       "url": "https://www.finextra.com/videoarticle/3643/binance-what-the-largest-ever-crypto-hack-means-for-cyber-resilience",
@@ -4840,6 +4836,16 @@
       "snippet": "In this interview, GlobalData's Phoebe Hodgson comments on the market reaction and implications to the Binance hack.",
       "competitors": [],
       "category": "ai-news"
+    },
+    {
+      "id": "3d3ca100d0dd",
+      "title": "The Argument for Buying Treasury Bonds Is Still Strong - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUhYVjNQODJTZ1VjYmVpYTQwdTNSWVBSVEZvdXpWS3JwN3JjV084TnZqVk41MTFUcWliTTlGTEJ2TU1oSDNoeUtfMjBwT2pFRGstQjROUHJualZBbW1keWs2UHZWalJDYjF2Sm5PN2ZRbjVKb2h5b3dXZWtWVmpWTUM2U05BanF4WFZteWVwVFJia2pQTldXYWcxaU4yNmlZTHZ3?oc=5",
+      "source": "Treasury",
+      "date": "2026-11-06T08:00:00+00:00",
+      "snippet": "The Argument for Buying Treasury Bonds Is Still Strong WSJ",
+      "competitors": [],
+      "category": "regulatory"
     },
     {
       "id": "49b698996058",
@@ -4960,16 +4966,6 @@
       "category": "ai-news"
     },
     {
-      "id": "c97e18ba742f",
-      "title": "Botato",
-      "url": "https://www.producthunt.com/products/botato-2",
-      "source": "Product Hunt — AI",
-      "date": "2026-11-04T06:57:55+00:00",
-      "snippet": "Bring your AI agent (Instinct, Hermes etc) to the meeting Discussion | Link",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "75f368f96b77",
       "title": "Effect buys Auckland's Born Digital to go national - Dealroom",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTDZJSWo3bFkxSGhudEpQZFRWZVpVMUUyak5ZSEdBc0lCRHFaQm02NWxvbGRKaUthWW1NUTFYR0RCWWQ1Z09SLVl0V3Y5VVEwSGRZdU1SSDVDWGpkYUtYWXJwTFNkemhiSWloVUZYTmZubHdtVFNhaUdNTllmUm5MRW4wcGV0WVhaVndTRw?oc=5",
@@ -4990,6 +4986,16 @@
       "snippet": "US Treasury's COINS Act Proposal Would Broaden AI Investment Prohibitions and Expand Biotechnology and Quantum Restrictions K&L Gates",
       "competitors": [],
       "category": "regulatory"
+    },
+    {
+      "id": "b4bddf431630",
+      "title": "Wahda Bank Partners with Backbase to Launch AI-Native Banking OS Across Libya - FF News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWkxkQVc4Zy1fbzhmUTYyMjN2akNZRUFmNTlnaWcxQWF0eDZzMFd2MXpPUkhMR1h5WHBneUlDV2p6R1NFOTZrSDNTcURqUDFzUTBFY3VIYnJBVDc1bklPM0RmZV94dWQycTI0M0M0YUZZaHI4RnNWNmhWVVYzT005MnN0MkJzZS0xRHZQTkhLTnlmVVZmMnNCWGhRQmViS0tlOWRV?oc=5",
+      "source": "Google News",
+      "date": "2026-11-03T08:00:00+00:00",
+      "snippet": "Wahda Bank Partners with Backbase to Launch AI-Native Banking OS Across Libya FF News",
+      "competitors": [],
+      "category": "ai-news"
     },
     {
       "id": "d0a3b134a478",
@@ -5064,16 +5070,6 @@
       "category": "ai-news"
     },
     {
-      "id": "90ae15fdc0b7",
-      "title": "2026 CU Times Luminaries Finalists: Credit Union Partner Product Innovation – Advances in AI - CUTimes",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMTdUclhRRGxzV19XRWJFWWRrTS1Sd1dHdmdzOUtNVG0wUnBTb0lQck1wOUp4S3pEem5FNWpfb0MxdGVvTE15S3NYUFNFMjIwa2pBWU9PVkFRR1VKQlB6bmVUVjNwZ3cycmJ1MGdDUGM1c01GWm9PcEVEaEw1ek5WRmR5YWMwLWFVTVdjaDU4bHoyZE1scExZcVc4ZkxxV01COXpmSXVtSkQ5U2R6ZXhpSU00cFpnQ1pZdy0wSlZB?oc=5",
-      "source": "Google News",
-      "date": "2026-11-02T08:00:00+00:00",
-      "snippet": "2026 CU Times Luminaries Finalists: Credit Union Partner Product Innovation – Advances in AI CUTimes",
-      "competitors": [],
-      "category": "ai-news"
-    },
-    {
       "id": "4597e36e318d",
       "title": "BPInsights: October 31, 2026 - Bank Policy Institute",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PQkR0WkhmSGNKM3dVc0I5Um8yRlBfM1FpblE4NHo1OU9mTVBCc0JqQktJNHBVRElFZlduVjBtSkxIWHQ0ZnhhWmp1SktpSjY1UGJXX1Nn?oc=5",
@@ -5090,6 +5086,16 @@
       "source": "FDIC",
       "date": "2026-10-30T18:09:02+00:00",
       "snippet": "BOARD MEETING | OCTOBER 30, 2026 FDIC Board of Directors Approve New Action By notational vote, the Federal Deposit Insurance Corporation's Board of Directors today unanimously approved the following matter. Materials and information related to this Board action are available on the Board Matters webpage . Notice of P…",
+      "competitors": [],
+      "category": "regulatory"
+    },
+    {
+      "id": "76a9c56c7a25",
+      "title": "NCUA Approves First New Federal Credit Union Charter Of 2026 - CU Today",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR1RKVGVfWnFOLUFNWGtVdUxIcE14Y0JCYWQxVGRPWWlRT0I4ME9WMjMzU05BZV9zcU5RYlN3YmwtYVNHTl9kOC1DZGIyRVZKdDIxZDl4T3N6aks2T3pVTUFTa0NoUmhlQUdwLTF3S3ZYZHlnQzlpa1BHQjcwTFlSZkRnT2FidlJWbVYzbUVwS0xzYV9sMFl6S2gzRzJadw?oc=5",
+      "source": "NCUA",
+      "date": "2026-10-30T17:23:25+00:00",
+      "snippet": "NCUA Approves First New Federal Credit Union Charter Of 2026 CU Today",
       "competitors": [],
       "category": "regulatory"
     },
