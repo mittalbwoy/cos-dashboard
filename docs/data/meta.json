@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T23:44:09.394525+00:00",
-  "item_count": 480,
+  "generated_at": "2026-12-29T21:07:53.481680+00:00",
+  "item_count": 487,
   "competitor_count": 25,
-  "ai_news_count": 333,
-  "regulatory_count": 122,
+  "ai_news_count": 338,
+  "regulatory_count": 124,
   "competitors": [
     "Eltropy",
     "Kasisto",
@@ -69,19 +69,19 @@
     },
     "Reddit r/MachineLearning": {
       "ok": false,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=MachineLearning&size=100&sort=desc&sort_type=created_utc"
     },
     "Reddit r/singularity": {
       "ok": false,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=singularity&size=100&sort=desc&sort_type=created_utc"
     },
     "Reddit r/fintech": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=fintech&size=100&sort=desc&sort_type=created_utc"
     },
     "Reddit r/CreditUnions": {
       "ok": false,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.pullpush.io/reddit/search/submission/?subreddit=CreditUnions&size=100&sort=desc&sort_type=created_utc"
     },
     "RSS: TechCrunch AI": {
       "ok": true,
@@ -113,7 +113,7 @@
     },
     "Regulatory: FDIC": {
       "ok": true,
-      "count": 24
+      "count": 23
     },
     "Regulatory: NCUA": {
       "ok": true,
@@ -121,7 +121,7 @@
     },
     "Regulatory: Treasury": {
       "ok": true,
-      "count": 35
+      "count": 38
     },
     "Google News: \"Eltropy\"": {
       "ok": true,
@@ -129,7 +129,7 @@
     },
     "Google News: \"Kasisto\"": {
       "ok": true,
-      "count": 2
+      "count": 3
     },
     "Google News: \"Posh\"": {
       "ok": true,
@@ -153,19 +153,19 @@
     },
     "Google News: \"Born Digital\"": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "Google News: conversational AI banking": {
       "ok": true,
-      "count": 23
+      "count": 21
     },
     "Google News: voice AI bank": {
       "ok": true,
-      "count": 17
+      "count": 19
     },
     "Google News: agentic AI bank": {
       "ok": true,
-      "count": 42
+      "count": 47
     },
     "Google News: credit union AI": {
       "ok": true,
