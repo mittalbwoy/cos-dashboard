@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T20:51:45.422917+00:00",
-  "item_count": 473,
-  "competitor_count": 25,
-  "ai_news_count": 327,
-  "regulatory_count": 121,
+  "generated_at": "2027-01-01T21:15:06.703675+00:00",
+  "item_count": 474,
+  "competitor_count": 24,
+  "ai_news_count": 326,
+  "regulatory_count": 124,
   "competitors": [
     "Eltropy",
     "Kasisto",
@@ -49,7 +49,7 @@
     },
     "HN search: conversational AI": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "HN search: voice AI": {
       "ok": true,
@@ -61,7 +61,7 @@
     },
     "HN search: banking AI": {
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "HN search: credit union AI": {
       "ok": true,
@@ -72,16 +72,16 @@
       "count": 0
     },
     "Reddit r/singularity": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
     },
     "Reddit r/fintech": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
     },
     "Reddit r/CreditUnions": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='api.pullpush.io', port=443): Read timed out. (read timeout=20)"
     },
     "RSS: TechCrunch AI": {
       "ok": true,
@@ -97,7 +97,7 @@
     },
     "RSS: Product Hunt — AI": {
       "ok": true,
-      "count": 48
+      "count": 49
     },
     "Regulatory: CFPB": {
       "ok": true,
@@ -117,11 +117,11 @@
     },
     "Regulatory: NCUA": {
       "ok": true,
-      "count": 24
+      "count": 23
     },
     "Regulatory: Treasury": {
       "ok": true,
-      "count": 38
+      "count": 42
     },
     "Google News: \"Eltropy\"": {
       "ok": true,
@@ -153,15 +153,15 @@
     },
     "Google News: \"Born Digital\"": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "Google News: conversational AI banking": {
       "ok": true,
-      "count": 20
+      "count": 18
     },
     "Google News: voice AI bank": {
       "ok": true,
-      "count": 17
+      "count": 16
     },
     "Google News: agentic AI bank": {
       "ok": true,
@@ -169,7 +169,7 @@
     },
     "Google News: credit union AI": {
       "ok": true,
-      "count": 43
+      "count": 41
     },
     "Blog: Eltropy Blog": {
       "ok": true,
